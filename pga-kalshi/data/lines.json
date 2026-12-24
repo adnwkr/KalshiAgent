@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-24T00:52:02+00:00",
+ "fetched_at": "2026-12-24T08:54:19+00:00",
  "tournaments": [
   {
    "event_key": "MAST27",
    "title": "2027 The Masters Champion",
    "close_time": "2027-04-25T23:00:00Z",
-   "win_overround": 97.7,
+   "win_overround": 94.0,
    "markets": [
     "win"
    ],
@@ -21,31 +21,19 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-SSCH"
      },
-     "win_prob_norm": 0.1792
+     "win_prob_norm": 0.1863
     },
     {
      "name": "Rory McIlroy",
      "win": {
-      "mid": 9.55,
-      "yes_bid": 9.5,
+      "mid": 8.95,
+      "yes_bid": 8.3,
       "yes_ask": 9.6,
       "last": 9.6,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-RMCI"
      },
-     "win_prob_norm": 0.0978
-    },
-    {
-     "name": "Cameron Young",
-     "win": {
-      "mid": 4.9,
-      "yes_bid": 4.8,
-      "yes_ask": 5.0,
-      "last": 4.8,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-CYOU"
-     },
-     "win_prob_norm": 0.0502
+     "win_prob_norm": 0.0953
     },
     {
      "name": "Jon Rahm",
@@ -57,31 +45,43 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-JRAH"
      },
-     "win_prob_norm": 0.0466
+     "win_prob_norm": 0.0484
+    },
+    {
+     "name": "Cameron Young",
+     "win": {
+      "mid": 4.45,
+      "yes_bid": 3.9,
+      "yes_ask": 5.0,
+      "last": 4.8,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-CYOU"
+     },
+     "win_prob_norm": 0.0474
     },
     {
      "name": "Ludvig Aberg",
      "win": {
-      "mid": 3.8,
-      "yes_bid": 3.7,
-      "yes_ask": 3.9,
+      "mid": 3.2,
+      "yes_bid": 2.6,
+      "yes_ask": 3.8,
       "last": 3.7,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-LABE"
      },
-     "win_prob_norm": 0.0389
+     "win_prob_norm": 0.0341
     },
     {
      "name": "Xander Schauffele",
      "win": {
-      "mid": 3.15,
-      "yes_bid": 2.9,
+      "mid": 3.05,
+      "yes_bid": 2.7,
       "yes_ask": 3.4,
-      "last": 3.8,
+      "last": 3.2,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-XSCH"
      },
-     "win_prob_norm": 0.0323
+     "win_prob_norm": 0.0325
     },
     {
      "name": "Matt Fitzpatrick",
@@ -93,26 +93,14 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-MFIT"
      },
-     "win_prob_norm": 0.0302
-    },
-    {
-     "name": "Sam Burns",
-     "win": {
-      "mid": 2.8,
-      "yes_bid": 2.7,
-      "yes_ask": 2.9,
-      "last": 2.9,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-SBUR"
-     },
-     "win_prob_norm": 0.0287
+     "win_prob_norm": 0.0314
     },
     {
      "name": "Bryson DeChambeau",
      "win": {
-      "mid": 2.6500000000000004,
-      "yes_bid": 2.6,
-      "yes_ask": 2.7,
+      "mid": 2.55,
+      "yes_bid": 2.3,
+      "yes_ask": 2.8,
       "last": 2.8,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-BDEC"
@@ -120,64 +108,40 @@
      "win_prob_norm": 0.0271
     },
     {
+     "name": "Sam Burns",
+     "win": {
+      "mid": 2.5,
+      "yes_bid": 2.2,
+      "yes_ask": 2.8,
+      "last": 2.7,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-SBUR"
+     },
+     "win_prob_norm": 0.0266
+    },
+    {
      "name": "Collin Morikawa",
      "win": {
-      "mid": 2.45,
-      "yes_bid": 2.4,
+      "mid": 2.35,
+      "yes_bid": 2.2,
       "yes_ask": 2.5,
       "last": 2.7,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-CMOR"
      },
-     "win_prob_norm": 0.0251
+     "win_prob_norm": 0.025
     },
     {
      "name": "Tommy Fleetwood",
      "win": {
-      "mid": 2.25,
-      "yes_bid": 2.2,
+      "mid": 2.2,
+      "yes_bid": 2.1,
       "yes_ask": 2.3,
       "last": 2.3,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-TFLE"
      },
-     "win_prob_norm": 0.023
-    },
-    {
-     "name": "Jackson Koivun",
-     "win": {
-      "mid": 2.1,
-      "yes_bid": 2.0,
-      "yes_ask": 2.2,
-      "last": 2.0,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-JKOI"
-     },
-     "win_prob_norm": 0.0215
-    },
-    {
-     "name": "Justin Rose",
-     "win": {
-      "mid": 2.1,
-      "yes_bid": 2.0,
-      "yes_ask": 2.2,
-      "last": 2.2,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-JROS"
-     },
-     "win_prob_norm": 0.0215
-    },
-    {
-     "name": "Joaquin Niemann",
-     "win": {
-      "mid": 1.9500000000000002,
-      "yes_bid": 1.8,
-      "yes_ask": 2.1,
-      "last": 2.1,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-JNIE"
-     },
-     "win_prob_norm": 0.02
+     "win_prob_norm": 0.0234
     },
     {
      "name": "Hideki Matsuyama",
@@ -189,55 +153,91 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-HMAT"
      },
-     "win_prob_norm": 0.02
+     "win_prob_norm": 0.0208
     },
     {
-     "name": "Chris Gotterup",
+     "name": "Justin Rose",
      "win": {
-      "mid": 1.9,
-      "yes_bid": 1.8,
-      "yes_ask": 2.0,
-      "last": 1.8,
+      "mid": 1.9000000000000001,
+      "yes_bid": 1.6,
+      "yes_ask": 2.2,
+      "last": 2.2,
       "volume": null,
-      "ticker": "KXPGATOUR-MAST27-CGOT"
+      "ticker": "KXPGATOUR-MAST27-JROS"
      },
-     "win_prob_norm": 0.0195
+     "win_prob_norm": 0.0202
     },
     {
      "name": "Viktor Hovland",
      "win": {
-      "mid": 1.9,
-      "yes_bid": 1.8,
+      "mid": 1.85,
+      "yes_bid": 1.7,
       "yes_ask": 2.0,
       "last": 2.0,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-VHOV"
      },
-     "win_prob_norm": 0.0195
+     "win_prob_norm": 0.0197
+    },
+    {
+     "name": "Jackson Koivun",
+     "win": {
+      "mid": 1.8,
+      "yes_bid": 1.6,
+      "yes_ask": 2.0,
+      "last": 1.8,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-JKOI"
+     },
+     "win_prob_norm": 0.0192
+    },
+    {
+     "name": "Joaquin Niemann",
+     "win": {
+      "mid": 1.75,
+      "yes_bid": 1.4,
+      "yes_ask": 2.1,
+      "last": 2.1,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-JNIE"
+     },
+     "win_prob_norm": 0.0186
+    },
+    {
+     "name": "Patrick Reed",
+     "win": {
+      "mid": 1.75,
+      "yes_bid": 1.7,
+      "yes_ask": 1.8,
+      "last": 1.8,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-PREE"
+     },
+     "win_prob_norm": 0.0186
     },
     {
      "name": "Wyndham Clark",
      "win": {
-      "mid": 1.85,
-      "yes_bid": 1.8,
+      "mid": 1.7,
+      "yes_bid": 1.5,
       "yes_ask": 1.9,
       "last": 1.9,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-WCLA"
      },
-     "win_prob_norm": 0.0189
+     "win_prob_norm": 0.0181
     },
     {
-     "name": "Patrick Reed",
+     "name": "Chris Gotterup",
      "win": {
-      "mid": 1.7999999999999998,
-      "yes_bid": 1.7,
-      "yes_ask": 1.9,
-      "last": 1.8,
+      "mid": 1.7,
+      "yes_bid": 1.4,
+      "yes_ask": 2.0,
+      "last": 2.0,
       "volume": null,
-      "ticker": "KXPGATOUR-MAST27-PREE"
+      "ticker": "KXPGATOUR-MAST27-CGOT"
      },
-     "win_prob_norm": 0.0184
+     "win_prob_norm": 0.0181
     },
     {
      "name": "Tiger Woods",
@@ -249,7 +249,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-TWOO"
      },
-     "win_prob_norm": 0.0169
+     "win_prob_norm": 0.0176
     },
     {
      "name": "Michael Brennan",
@@ -261,7 +261,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-MBRE"
      },
-     "win_prob_norm": 0.0138
+     "win_prob_norm": 0.0144
     },
     {
      "name": "Justin Thomas",
@@ -273,7 +273,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-JTHO"
      },
-     "win_prob_norm": 0.0133
+     "win_prob_norm": 0.0138
     },
     {
      "name": "Russell Henley",
@@ -285,7 +285,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-RHEN"
      },
-     "win_prob_norm": 0.0128
+     "win_prob_norm": 0.0133
     },
     {
      "name": "Patrick Cantlay",
@@ -297,7 +297,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-PCAN"
      },
-     "win_prob_norm": 0.0128
+     "win_prob_norm": 0.0133
     },
     {
      "name": "Si Woo Kim",
@@ -309,7 +309,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-SKIM"
      },
-     "win_prob_norm": 0.0118
+     "win_prob_norm": 0.0122
     },
     {
      "name": "Robert MacIntyre",
@@ -321,7 +321,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-RMAC"
      },
-     "win_prob_norm": 0.0118
+     "win_prob_norm": 0.0122
     },
     {
      "name": "Min Woo Lee",
@@ -329,11 +329,11 @@
       "mid": 1.1,
       "yes_bid": 1.0,
       "yes_ask": 1.2,
-      "last": 1.1,
+      "last": 1.2,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-MWLE"
      },
-     "win_prob_norm": 0.0113
+     "win_prob_norm": 0.0117
     },
     {
      "name": "Jacob Bridgeman",
@@ -341,11 +341,11 @@
       "mid": 1.05,
       "yes_bid": 1.0,
       "yes_ask": 1.1,
-      "last": 1.2,
+      "last": 1.1,
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-JBRI"
      },
-     "win_prob_norm": 0.0108
+     "win_prob_norm": 0.0112
     },
     {
      "name": "Jordan Spieth",
@@ -357,7 +357,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-JSPI"
      },
-     "win_prob_norm": 0.0108
+     "win_prob_norm": 0.0112
     },
     {
      "name": "Tom Kim",
@@ -369,7 +369,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-TKIM"
      },
-     "win_prob_norm": 0.0097
+     "win_prob_norm": 0.0101
     },
     {
      "name": "Shane Lowry",
@@ -381,19 +381,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-SLOW"
      },
-     "win_prob_norm": 0.0092
-    },
-    {
-     "name": "J.J. Spaun",
-     "win": {
-      "mid": 0.9,
-      "yes_bid": 0.8,
-      "yes_ask": 1.0,
-      "last": 1.0,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-JSPA"
-     },
-     "win_prob_norm": 0.0092
+     "win_prob_norm": 0.0096
     },
     {
      "name": "Jake Knapp",
@@ -405,7 +393,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-JKNA"
      },
-     "win_prob_norm": 0.0087
+     "win_prob_norm": 0.009
     },
     {
      "name": "Michael Thorbjornsen",
@@ -417,19 +405,19 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-MTHO"
      },
-     "win_prob_norm": 0.0087
+     "win_prob_norm": 0.009
     },
     {
-     "name": "Adam Scott",
+     "name": "J.J. Spaun",
      "win": {
-      "mid": 0.8,
+      "mid": 0.85,
       "yes_bid": 0.7,
-      "yes_ask": 0.9,
-      "last": 0.9,
+      "yes_ask": 1.0,
+      "last": 1.0,
       "volume": null,
-      "ticker": "KXPGATOUR-MAST27-ASCO"
+      "ticker": "KXPGATOUR-MAST27-JSPA"
      },
-     "win_prob_norm": 0.0082
+     "win_prob_norm": 0.009
     },
     {
      "name": "Maverick McNealy",
@@ -441,7 +429,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-MMCN"
      },
-     "win_prob_norm": 0.0077
+     "win_prob_norm": 0.008
     },
     {
      "name": "Ryan Gerard",
@@ -453,7 +441,19 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-RGER"
      },
-     "win_prob_norm": 0.0077
+     "win_prob_norm": 0.008
+    },
+    {
+     "name": "Adam Scott",
+     "win": {
+      "mid": 0.75,
+      "yes_bid": 0.6,
+      "yes_ask": 0.9,
+      "last": 0.9,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-ASCO"
+     },
+     "win_prob_norm": 0.008
     },
     {
      "name": "Akshay Bhatia",
@@ -465,7 +465,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-ABHA"
      },
-     "win_prob_norm": 0.0077
+     "win_prob_norm": 0.008
     },
     {
      "name": "Ben Griffin",
@@ -477,7 +477,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-BGRI"
      },
-     "win_prob_norm": 0.0061
+     "win_prob_norm": 0.0064
     },
     {
      "name": "Kurt Kitayama",
@@ -489,7 +489,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-KKIT"
      },
-     "win_prob_norm": 0.0056
+     "win_prob_norm": 0.0059
     },
     {
      "name": "Sungjae Im",
@@ -501,31 +501,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-SJIM"
      },
-     "win_prob_norm": 0.0056
-    },
-    {
-     "name": "Alex Fitzpatrick",
-     "win": {
-      "mid": 0.5,
-      "yes_bid": 0.4,
-      "yes_ask": 0.6,
-      "last": 0.4,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-AFIT"
-     },
-     "win_prob_norm": 0.0051
-    },
-    {
-     "name": "Aaron Rai",
-     "win": {
-      "mid": 0.5,
-      "yes_bid": 0.4,
-      "yes_ask": 0.6,
-      "last": 0.6,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-ARAI"
-     },
-     "win_prob_norm": 0.0051
+     "win_prob_norm": 0.0059
     },
     {
      "name": "Kristoffer Reitan",
@@ -537,7 +513,31 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-KREI"
      },
-     "win_prob_norm": 0.0046
+     "win_prob_norm": 0.0048
+    },
+    {
+     "name": "Alex Fitzpatrick",
+     "win": {
+      "mid": 0.44999999999999996,
+      "yes_bid": 0.3,
+      "yes_ask": 0.6,
+      "last": 0.4,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-AFIT"
+     },
+     "win_prob_norm": 0.0048
+    },
+    {
+     "name": "Aaron Rai",
+     "win": {
+      "mid": 0.44999999999999996,
+      "yes_bid": 0.3,
+      "yes_ask": 0.6,
+      "last": 0.6,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-ARAI"
+     },
+     "win_prob_norm": 0.0048
     },
     {
      "name": "Rickie Fowler",
@@ -549,19 +549,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-RFOW"
      },
-     "win_prob_norm": 0.0041
-    },
-    {
-     "name": "Bud Cauley",
-     "win": {
-      "mid": 0.4,
-      "yes_bid": 0.3,
-      "yes_ask": 0.5,
-      "last": 0.5,
-      "volume": null,
-      "ticker": "KXPGATOUR-MAST27-BCAU"
-     },
-     "win_prob_norm": 0.0041
+     "win_prob_norm": 0.0043
     },
     {
      "name": "Keegan Bradley",
@@ -573,7 +561,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-KBRA"
      },
-     "win_prob_norm": 0.0036
+     "win_prob_norm": 0.0037
     },
     {
      "name": "Lucas Herbert",
@@ -585,7 +573,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-LHER"
      },
-     "win_prob_norm": 0.0036
+     "win_prob_norm": 0.0037
     },
     {
      "name": "Keith Mitchell",
@@ -597,7 +585,19 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-KMIT"
      },
-     "win_prob_norm": 0.0036
+     "win_prob_norm": 0.0037
+    },
+    {
+     "name": "Bud Cauley",
+     "win": {
+      "mid": 0.35,
+      "yes_bid": 0.2,
+      "yes_ask": 0.5,
+      "last": 0.5,
+      "volume": null,
+      "ticker": "KXPGATOUR-MAST27-BCAU"
+     },
+     "win_prob_norm": 0.0037
     },
     {
      "name": "Alex Noren",
@@ -609,7 +609,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-ANOR"
      },
-     "win_prob_norm": 0.0031
+     "win_prob_norm": 0.0032
     },
     {
      "name": "Alex Smalley",
@@ -621,7 +621,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-ASMA"
      },
-     "win_prob_norm": 0.0031
+     "win_prob_norm": 0.0032
     },
     {
      "name": "Matt Wallace",
@@ -633,7 +633,7 @@
       "volume": null,
       "ticker": "KXPGATOUR-MAST27-MWAL"
      },
-     "win_prob_norm": 0.0015
+     "win_prob_norm": 0.0016
     }
    ]
   }
