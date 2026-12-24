@@ -1,250 +1,8 @@
 {
- "fetched_at": "2026-12-23T19:01:22+00:00",
- "credits_used": "147",
- "credits_remaining": "353",
+ "fetched_at": "2026-12-24T00:24:41+00:00",
+ "credits_used": "150",
+ "credits_remaining": "350",
  "games": [
-  {
-   "odds_api_id": "27f9cdb61e3a6efa81053e42f017fbf4",
-   "commence_time": "2026-12-24T00:10:00Z",
-   "away": "DET",
-   "home": "ATL",
-   "n_books": 8,
-   "consensus": {
-    "spread_home": -2.5,
-    "total": 219.5,
-    "novig_home_win": 0.56,
-    "novig_home_cover": 0.5,
-    "novig_over": 0.5
-   },
-   "pinnacle": {
-    "spread": {
-     "home_point": -2.0,
-     "home_price": -116,
-     "away_point": 2.0,
-     "away_price": 103,
-     "novig_home_cover": 0.5216
-    },
-    "total": {
-     "point": 219.0,
-     "over_price": -111,
-     "under_price": -103,
-     "novig_over": 0.509
-    },
-    "ml": {
-     "home": -139,
-     "away": 123,
-     "novig_home": 0.5646
-    }
-   },
-   "best": {
-    "home_spread": {
-     "point": -2.5,
-     "price": -108,
-     "book": "fanduel"
-    },
-    "away_spread": {
-     "point": 2.5,
-     "price": -105,
-     "book": "espnbet"
-    },
-    "over": {
-     "point": 218.5,
-     "price": -115,
-     "book": "betrivers"
-    },
-    "under": {
-     "point": 219.5,
-     "price": -112,
-     "book": "betmgm"
-    },
-    "home_ml": {
-     "price": -140,
-     "book": "espnbet"
-    },
-    "away_ml": {
-     "price": 120,
-     "book": "fanduel"
-    }
-   },
-   "books": {
-    "fanduel": {
-     "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
-     "ml": {
-      "home": -142,
-      "away": 120,
-      "novig_home": 0.5635
-     },
-     "spread": {
-      "home_point": -2.5,
-      "home_price": -108,
-      "away_point": 2.5,
-      "away_price": -112,
-      "novig_home_cover": 0.4957
-     },
-     "total": {
-      "point": 219.5,
-      "over_price": -106,
-      "under_price": -114,
-      "novig_over": 0.4913
-     }
-    },
-    "draftkings": {
-     "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
-     "ml": {
-      "home": -142,
-      "away": 119,
-      "novig_home": 0.5624
-     },
-     "spread": {
-      "home_point": -2.5,
-      "home_price": -113,
-      "away_point": 2.5,
-      "away_price": -107,
-      "novig_home_cover": 0.5065
-     },
-     "total": {
-      "point": 219.5,
-      "over_price": -107,
-      "under_price": -113,
-      "novig_over": 0.4935
-     }
-    },
-    "espnbet": {
-     "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
-     "ml": {
-      "home": -140,
-      "away": 120,
-      "novig_home": 0.562
-     },
-     "spread": {
-      "home_point": -2.5,
-      "home_price": -115,
-      "away_point": 2.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
-     },
-     "total": {
-      "point": 219.5,
-      "over_price": -105,
-      "under_price": -115,
-      "novig_over": 0.4892
-     }
-    },
-    "betrivers": {
-     "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
-     "ml": {
-      "home": -148,
-      "away": 120,
-      "novig_home": 0.5676
-     },
-     "spread": {
-      "home_point": -2.5,
-      "home_price": -112,
-      "away_point": 2.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5021
-     },
-     "total": {
-      "point": 218.5,
-      "over_price": -115,
-      "under_price": -108,
-      "novig_over": 0.5074
-     }
-    },
-    "lowvig": {
-     "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
-     "ml": {
-      "home": -138,
-      "away": 122,
-      "novig_home": 0.5628
-     },
-     "spread": {
-      "home_point": -2.5,
-      "home_price": -106,
-      "away_point": 2.5,
-      "away_price": -106,
-      "novig_home_cover": 0.5
-     },
-     "total": {
-      "point": 219.0,
-      "over_price": -110,
-      "under_price": -104,
-      "novig_over": 0.5068
-     }
-    },
-    "betmgm": {
-     "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
-     "ml": {
-      "home": -140,
-      "away": 115,
-      "novig_home": 0.5564
-     },
-     "spread": {
-      "home_point": -2.5,
-      "home_price": -108,
-      "away_point": 2.5,
-      "away_price": -110,
-      "novig_home_cover": 0.4978
-     },
-     "total": {
-      "point": 219.5,
-      "over_price": -105,
-      "under_price": -112,
-      "novig_over": 0.4923
-     }
-    },
-    "bovada": {
-     "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
-     "ml": {
-      "home": -140,
-      "away": 120,
-      "novig_home": 0.562
-     },
-     "spread": {
-      "home_point": -2.5,
-      "home_price": -110,
-      "away_point": 2.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
-     },
-     "total": {
-      "point": 219.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
-     }
-    },
-    "pinnacle": {
-     "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
-     "ml": {
-      "home": -139,
-      "away": 123,
-      "novig_home": 0.5646
-     },
-     "spread": {
-      "home_point": -2.0,
-      "home_price": -116,
-      "away_point": 2.0,
-      "away_price": 103,
-      "novig_home_cover": 0.5216
-     },
-     "total": {
-      "point": 219.0,
-      "over_price": -111,
-      "under_price": -103,
-      "novig_over": 0.509
-     }
-    }
-   }
-  },
   {
    "odds_api_id": "338167cb668384462a7a143b13009b8f",
    "commence_time": "2026-12-24T00:10:00Z",
@@ -252,121 +10,121 @@
    "home": "ORL",
    "n_books": 8,
    "consensus": {
-    "spread_home": -3.5,
-    "total": 207.5,
-    "novig_home_win": 0.6,
+    "spread_home": -1.75,
+    "total": 213.5,
+    "novig_home_win": 0.53,
     "novig_home_cover": 0.5,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
      "home_point": -4.0,
-     "home_price": -103,
+     "home_price": -101,
      "away_point": 4.0,
-     "away_price": -107,
-     "novig_home_cover": 0.4954
+     "away_price": -109,
+     "novig_home_cover": 0.4907
     },
     "total": {
-     "point": 208.0,
-     "over_price": -106,
-     "under_price": -106,
-     "novig_over": 0.5
+     "point": 207.5,
+     "over_price": -104,
+     "under_price": -108,
+     "novig_over": 0.4954
     },
     "ml": {
-     "home": -161,
-     "away": 144,
-     "novig_home": 0.6008
+     "home": -159,
+     "away": 143,
+     "novig_home": 0.5987
     }
    },
    "best": {
     "home_spread": {
-     "point": -3.5,
+     "point": -0.5,
+     "price": -118,
+     "book": "betrivers"
+    },
+    "away_spread": {
+     "point": 2.5,
+     "price": -125,
+     "book": "fanduel"
+    },
+    "over": {
+     "point": 212.5,
+     "price": -130,
+     "book": "fanduel"
+    },
+    "under": {
+     "point": 215.5,
      "price": -110,
      "book": "betmgm"
     },
-    "away_spread": {
-     "point": 3.5,
-     "price": -105,
-     "book": "espnbet"
-    },
-    "over": {
-     "point": 206.5,
+    "home_ml": {
      "price": -115,
-     "book": "espnbet"
-    },
-    "under": {
-     "point": 208.5,
-     "price": -112,
      "book": "betrivers"
     },
-    "home_ml": {
-     "price": -165,
-     "book": "betmgm"
-    },
     "away_ml": {
-     "price": 140,
+     "price": 100,
      "book": "fanduel"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -166,
-      "away": 140,
-      "novig_home": 0.5996
+      "home": -128,
+      "away": 100,
+      "novig_home": 0.5289
      },
      "spread": {
-      "home_point": -3.5,
-      "home_price": -114,
-      "away_point": 3.5,
-      "away_price": -106,
-      "novig_home_cover": 0.5087
+      "home_point": -2.5,
+      "home_price": -106,
+      "away_point": 2.5,
+      "away_price": -125,
+      "novig_home_cover": 0.4808
      },
      "total": {
-      "point": 207.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "point": 212.5,
+      "over_price": -130,
+      "under_price": -102,
+      "novig_over": 0.5282
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": -166,
-      "away": 140,
-      "novig_home": 0.5996
+      "home": -130,
+      "away": 100,
+      "novig_home": 0.5306
      },
      "spread": {
-      "home_point": -3.5,
-      "home_price": -113,
-      "away_point": 3.5,
-      "away_price": -107,
-      "novig_home_cover": 0.5065
+      "home_point": -1.5,
+      "home_price": -117,
+      "away_point": 1.5,
+      "away_price": -111,
+      "novig_home_cover": 0.5062
      },
      "total": {
-      "point": 207.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "point": 214.5,
+      "over_price": -111,
+      "under_price": -117,
+      "novig_over": 0.4938
      }
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:10:55Z",
      "ml": {
-      "home": -160,
-      "away": 141,
-      "novig_home": 0.5973
+      "home": -163,
+      "away": 144,
+      "novig_home": 0.6019
      },
      "spread": {
-      "home_point": -3.5,
-      "home_price": -109,
-      "away_point": 3.5,
-      "away_price": -103,
-      "novig_home_cover": 0.5069
+      "home_point": -4.0,
+      "home_price": -103,
+      "away_point": 4.0,
+      "away_price": -109,
+      "novig_home_cover": 0.4931
      },
      "total": {
       "point": 207.5,
@@ -377,341 +135,517 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": -165,
-      "away": 140,
-      "novig_home": 0.5991
+      "home": -135,
+      "away": 100,
+      "novig_home": 0.5347
      },
      "spread": {
-      "home_point": -3.5,
-      "home_price": -110,
-      "away_point": 3.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5022
+      "home_point": -1.5,
+      "home_price": -118,
+      "away_point": 1.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5082
      },
      "total": {
-      "point": 207.5,
-      "over_price": -110,
-      "under_price": -108,
-      "novig_over": 0.5022
+      "point": 215.5,
+      "over_price": -108,
+      "under_price": -110,
+      "novig_over": 0.4978
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": -167,
-      "away": 138,
-      "novig_home": 0.5982
+      "home": -115,
+      "away": -110,
+      "novig_home": 0.5052
      },
      "spread": {
-      "home_point": -3.5,
-      "home_price": -110,
-      "away_point": 3.5,
-      "away_price": -112,
-      "novig_home_cover": 0.4979
+      "home_point": -0.5,
+      "home_price": -118,
+      "away_point": 0.5,
+      "away_price": -114,
+      "novig_home_cover": 0.504
      },
      "total": {
-      "point": 208.5,
-      "over_price": -112,
-      "under_price": -112,
-      "novig_over": 0.5
+      "point": 214.5,
+      "over_price": -118,
+      "under_price": -115,
+      "novig_over": 0.503
      }
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": -165,
-      "away": 140,
-      "novig_home": 0.5991
+      "home": -130,
+      "away": 100,
+      "novig_home": 0.5306
      },
      "spread": {
-      "home_point": -3.5,
+      "home_point": -1.5,
       "home_price": -115,
-      "away_point": 3.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
+      "away_point": 1.5,
+      "away_price": -115,
+      "novig_home_cover": 0.5
      },
      "total": {
-      "point": 206.5,
+      "point": 214.5,
       "over_price": -115,
-      "under_price": -105,
-      "novig_over": 0.5108
+      "under_price": -115,
+      "novig_over": 0.5
      }
     },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:19:58Z",
      "ml": {
-      "home": -161,
-      "away": 144,
-      "novig_home": 0.6008
+      "home": -159,
+      "away": 143,
+      "novig_home": 0.5987
      },
      "spread": {
       "home_point": -4.0,
-      "home_price": -103,
+      "home_price": -101,
       "away_point": 4.0,
-      "away_price": -107,
-      "novig_home_cover": 0.4954
+      "away_price": -109,
+      "novig_home_cover": 0.4907
      },
      "total": {
-      "point": 208.0,
-      "over_price": -106,
-      "under_price": -106,
-      "novig_over": 0.5
+      "point": 207.5,
+      "over_price": -104,
+      "under_price": -108,
+      "novig_over": 0.4954
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
-      "home": -165,
-      "away": 140,
-      "novig_home": 0.5991
+      "home": -130,
+      "away": 100,
+      "novig_home": 0.5306
      },
      "spread": {
-      "home_point": -4.0,
+      "home_point": -2.0,
       "home_price": -110,
-      "away_point": 4.0,
-      "away_price": -110,
+      "away_point": 2.0,
+      "away_price": -120,
+      "novig_home_cover": 0.4899
+     },
+     "total": {
+      "point": 212.5,
+      "over_price": -110,
+      "under_price": -120,
+      "novig_over": 0.4899
+     }
+    }
+   }
+  },
+  {
+   "odds_api_id": "27f9cdb61e3a6efa81053e42f017fbf4",
+   "commence_time": "2026-12-24T00:11:00Z",
+   "away": "DET",
+   "home": "ATL",
+   "n_books": 8,
+   "consensus": {
+    "spread_home": -5.0,
+    "total": 231.75,
+    "novig_home_win": 0.64,
+    "novig_home_cover": 0.5,
+    "novig_over": 0.5
+   },
+   "pinnacle": {
+    "spread": {
+     "home_point": -2.5,
+     "home_price": -105,
+     "away_point": 2.5,
+     "away_price": -105,
+     "novig_home_cover": 0.5
+    },
+    "total": {
+     "point": 219.0,
+     "over_price": -112,
+     "under_price": 100,
+     "novig_over": 0.5138
+    },
+    "ml": {
+     "home": -136,
+     "away": 123,
+     "novig_home": 0.5624
+    }
+   },
+   "best": {
+    "home_spread": {
+     "point": -4.5,
+     "price": -120,
+     "book": "betmgm"
+    },
+    "away_spread": {
+     "point": 5.5,
+     "price": -112,
+     "book": "fanduel"
+    },
+    "over": {
+     "point": 231.5,
+     "price": -117,
+     "book": "draftkings"
+    },
+    "under": {
+     "point": 234.5,
+     "price": -118,
+     "book": "betrivers"
+    },
+    "home_ml": {
+     "price": -210,
+     "book": "betmgm"
+    },
+    "away_ml": {
+     "price": 172,
+     "book": "fanduel"
+    }
+   },
+   "books": {
+    "fanduel": {
+     "title": "FanDuel",
+     "last_update": "2026-12-24T00:24:19Z",
+     "ml": {
+      "home": -225,
+      "away": 172,
+      "novig_home": 0.6531
+     },
+     "spread": {
+      "home_point": -5.5,
+      "home_price": -118,
+      "away_point": 5.5,
+      "away_price": -112,
+      "novig_home_cover": 0.5061
+     },
+     "total": {
+      "point": 233.5,
+      "over_price": 104,
+      "under_price": -138,
+      "novig_over": 0.4581
+     }
+    },
+    "draftkings": {
+     "title": "DraftKings",
+     "last_update": "2026-12-24T00:24:26Z",
+     "ml": {
+      "home": -216,
+      "away": 164,
+      "novig_home": 0.6434
+     },
+     "spread": {
+      "home_point": -5.5,
+      "home_price": -106,
+      "away_point": 5.5,
+      "away_price": -122,
+      "novig_home_cover": 0.4836
+     },
+     "total": {
+      "point": 231.5,
+      "over_price": -117,
+      "under_price": -111,
+      "novig_over": 0.5062
+     }
+    },
+    "espnbet": {
+     "title": "theScore Bet",
+     "last_update": "2026-12-24T00:24:14Z",
+     "ml": {
+      "home": -220,
+      "away": 170,
+      "novig_home": 0.6499
+     },
+     "spread": {
+      "home_point": -5.5,
+      "home_price": -110,
+      "away_point": 5.5,
+      "away_price": -120,
+      "novig_home_cover": 0.4899
+     },
+     "total": {
+      "point": 232.5,
+      "over_price": -115,
+      "under_price": -115,
+      "novig_over": 0.5
+     }
+    },
+    "betrivers": {
+     "title": "BetRivers",
+     "last_update": "2026-12-24T00:24:04Z",
+     "ml": {
+      "home": -225,
+      "away": 170,
+      "novig_home": 0.6515
+     },
+     "spread": {
+      "home_point": -5.5,
+      "home_price": -114,
+      "away_point": 5.5,
+      "away_price": -118,
+      "novig_home_cover": 0.496
+     },
+     "total": {
+      "point": 234.5,
+      "over_price": -114,
+      "under_price": -118,
+      "novig_over": 0.496
+     }
+    },
+    "lowvig": {
+     "title": "LowVig.ag",
+     "last_update": "2026-12-24T00:10:55Z",
+     "ml": {
+      "home": -136,
+      "away": 120,
+      "novig_home": 0.559
+     },
+     "spread": {
+      "home_point": -2.5,
+      "home_price": -106,
+      "away_point": 2.5,
+      "away_price": -106,
       "novig_home_cover": 0.5
      },
      "total": {
-      "point": 208.0,
-      "over_price": -110,
+      "point": 219.5,
+      "over_price": -104,
       "under_price": -110,
+      "novig_over": 0.4932
+     }
+    },
+    "betmgm": {
+     "title": "BetMGM",
+     "last_update": "2026-12-24T00:24:35Z",
+     "ml": {
+      "home": -210,
+      "away": 160,
+      "novig_home": 0.6379
+     },
+     "spread": {
+      "home_point": -4.5,
+      "home_price": -120,
+      "away_point": 4.5,
+      "away_price": -108,
+      "novig_home_cover": 0.5123
+     },
+     "total": {
+      "point": 231.5,
+      "over_price": -118,
+      "under_price": -112,
+      "novig_over": 0.5061
+     }
+    },
+    "bovada": {
+     "title": "Bovada",
+     "last_update": "2026-12-24T00:24:40Z",
+     "ml": {
+      "home": -200,
+      "away": 150,
+      "novig_home": 0.625
+     },
+     "spread": {
+      "home_point": -4.5,
+      "home_price": -110,
+      "away_point": 4.5,
+      "away_price": -120,
+      "novig_home_cover": 0.4899
+     },
+     "total": {
+      "point": 232.0,
+      "over_price": -115,
+      "under_price": -115,
       "novig_over": 0.5
+     }
+    },
+    "pinnacle": {
+     "title": "Pinnacle",
+     "last_update": "2026-12-24T00:09:50Z",
+     "ml": {
+      "home": -136,
+      "away": 123,
+      "novig_home": 0.5624
+     },
+     "spread": {
+      "home_point": -2.5,
+      "home_price": -105,
+      "away_point": 2.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5
+     },
+     "total": {
+      "point": 219.0,
+      "over_price": -112,
+      "under_price": 100,
+      "novig_over": 0.5138
      }
     }
    }
   },
   {
    "odds_api_id": "eb98535bebbe883e46240dc1f45a5edb",
-   "commence_time": "2026-12-24T00:10:00Z",
+   "commence_time": "2026-12-24T00:11:00Z",
    "away": "CLE",
    "home": "WAS",
    "n_books": 8,
    "consensus": {
-    "spread_home": 8.5,
-    "total": 224.75,
-    "novig_home_win": 0.26,
+    "spread_home": 16.0,
+    "total": 234.5,
+    "novig_home_win": 0.11,
     "novig_home_cover": 0.5,
-    "novig_over": 0.5
+    "novig_over": 0.51
    },
    "pinnacle": {
     "spread": {
-     "home_point": 8.5,
-     "home_price": -106,
-     "away_point": -8.5,
-     "away_price": -106,
-     "novig_home_cover": 0.5
+     "home_point": 10.0,
+     "home_price": -115,
+     "away_point": -10.0,
+     "away_price": 104,
+     "novig_home_cover": 0.5218
     },
     "total": {
-     "point": 224.5,
-     "over_price": -114,
+     "point": 226.5,
+     "over_price": -111,
      "under_price": -101,
-     "novig_over": 0.5146
+     "novig_over": 0.5115
     },
     "ml": {
-     "home": 255,
-     "away": -306,
-     "novig_home": 0.2721
+     "home": 292,
+     "away": -345,
+     "novig_home": 0.2476
     }
    },
    "best": {
     "home_spread": {
-     "point": 8.5,
-     "price": -108,
+     "point": 18.5,
+     "price": -114,
      "book": "draftkings"
     },
     "away_spread": {
-     "point": -7.5,
-     "price": -114,
-     "book": "betrivers"
+     "point": -15.5,
+     "price": -120,
+     "book": "fanduel"
     },
     "over": {
-     "point": 224.5,
-     "price": -109,
+     "point": 232.5,
+     "price": -121,
      "book": "betrivers"
     },
     "under": {
-     "point": 225.5,
-     "price": -110,
-     "book": "betmgm"
+     "point": 234.5,
+     "price": -106,
+     "book": "fanduel"
     },
     "home_ml": {
-     "price": 270,
-     "book": "espnbet"
+     "price": 900,
+     "book": "betmgm"
     },
     "away_ml": {
-     "price": -315,
-     "book": "betrivers"
+     "price": -1360,
+     "book": "draftkings"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": 265,
-      "away": -330,
-      "novig_home": 0.2631
+      "home": 750,
+      "away": -1600,
+      "novig_home": 0.1111
      },
      "spread": {
-      "home_point": 8.5,
-      "home_price": -114,
-      "away_point": -8.5,
-      "away_price": -106,
-      "novig_home_cover": 0.5087
+      "home_point": 15.5,
+      "home_price": -110,
+      "away_point": -15.5,
+      "away_price": -120,
+      "novig_home_cover": 0.4899
      },
      "total": {
-      "point": 225.5,
-      "over_price": -108,
-      "under_price": -112,
-      "novig_over": 0.4957
+      "point": 234.5,
+      "over_price": -125,
+      "under_price": -106,
+      "novig_over": 0.5192
      }
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": 270,
-      "away": -340,
-      "novig_home": 0.2591
+      "home": 750,
+      "away": -1600,
+      "novig_home": 0.1111
      },
      "spread": {
-      "home_point": 8.5,
-      "home_price": -110,
-      "away_point": -8.5,
+      "home_point": 18.5,
+      "home_price": -120,
+      "away_point": -18.5,
       "away_price": -110,
-      "novig_home_cover": 0.5
+      "novig_home_cover": 0.5101
      },
      "total": {
-      "point": 225.5,
-      "over_price": -105,
-      "under_price": -115,
-      "novig_over": 0.4892
+      "point": 234.5,
+      "over_price": -120,
+      "under_price": -110,
+      "novig_over": 0.5101
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": 250,
-      "away": -315,
-      "novig_home": 0.2735
+      "home": 750,
+      "away": -1667,
+      "novig_home": 0.1109
      },
      "spread": {
-      "home_point": 7.5,
-      "home_price": -108,
-      "away_point": -7.5,
-      "away_price": -114,
-      "novig_home_cover": 0.4936
+      "home_point": 16.5,
+      "home_price": -114,
+      "away_point": -16.5,
+      "away_price": -118,
+      "novig_home_cover": 0.496
      },
      "total": {
-      "point": 224.5,
-      "over_price": -109,
-      "under_price": -114,
-      "novig_over": 0.4947
+      "point": 232.5,
+      "over_price": -121,
+      "under_price": -112,
+      "novig_over": 0.5089
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": 270,
-      "away": -336,
-      "novig_home": 0.2596
+      "home": 800,
+      "away": -1360,
+      "novig_home": 0.1066
      },
      "spread": {
-      "home_point": 8.5,
-      "home_price": -108,
-      "away_point": -8.5,
-      "away_price": -112,
-      "novig_home_cover": 0.4957
+      "home_point": 18.5,
+      "home_price": -114,
+      "away_point": -18.5,
+      "away_price": -113,
+      "novig_home_cover": 0.501
      },
      "total": {
-      "point": 224.5,
-      "over_price": -115,
-      "under_price": -105,
-      "novig_over": 0.5108
+      "point": 234.5,
+      "over_price": -114,
+      "under_price": -113,
+      "novig_over": 0.501
      }
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:10:55Z",
      "ml": {
-      "home": 274,
-      "away": -331,
-      "novig_home": 0.2582
-     },
-     "spread": {
-      "home_point": 8.5,
-      "home_price": -104,
-      "away_point": -8.5,
-      "away_price": -108,
-      "novig_home_cover": 0.4954
-     },
-     "total": {
-      "point": 224.5,
-      "over_price": -110,
-      "under_price": -104,
-      "novig_over": 0.5068
-     }
-    },
-    "betmgm": {
-     "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
-     "ml": {
-      "home": 270,
-      "away": -325,
-      "novig_home": 0.2611
-     },
-     "spread": {
-      "home_point": 8.5,
-      "home_price": -108,
-      "away_point": -8.5,
-      "away_price": -110,
-      "novig_home_cover": 0.4978
-     },
-     "total": {
-      "point": 225.5,
-      "over_price": -108,
-      "under_price": -110,
-      "novig_over": 0.4978
-     }
-    },
-    "bovada": {
-     "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
-     "ml": {
-      "home": 255,
-      "away": -310,
-      "novig_home": 0.2714
-     },
-     "spread": {
-      "home_point": 8.5,
-      "home_price": -110,
-      "away_point": -8.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
-     },
-     "total": {
-      "point": 225.0,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
-     }
-    },
-    "pinnacle": {
-     "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
-     "ml": {
-      "home": 255,
-      "away": -306,
-      "novig_home": 0.2721
+      "home": 285,
+      "away": -345,
+      "novig_home": 0.251
      },
      "spread": {
       "home_point": 8.5,
@@ -721,10 +655,76 @@
       "novig_home_cover": 0.5
      },
      "total": {
-      "point": 224.5,
-      "over_price": -114,
+      "point": 226.5,
+      "over_price": -113,
+      "under_price": -102,
+      "novig_over": 0.5123
+     }
+    },
+    "betmgm": {
+     "title": "BetMGM",
+     "last_update": "2026-12-24T00:24:35Z",
+     "ml": {
+      "home": 900,
+      "away": -1600,
+      "novig_home": 0.096
+     },
+     "spread": {
+      "home_point": 17.5,
+      "home_price": -110,
+      "away_point": -17.5,
+      "away_price": -120,
+      "novig_home_cover": 0.4899
+     },
+     "total": {
+      "point": 234.5,
+      "over_price": -110,
+      "under_price": -118,
+      "novig_over": 0.4918
+     }
+    },
+    "bovada": {
+     "title": "Bovada",
+     "last_update": "2026-12-24T00:21:12Z",
+     "ml": {
+      "home": 650,
+      "away": -1200,
+      "novig_home": 0.1262
+     },
+     "spread": {
+      "home_point": 15.5,
+      "home_price": -115,
+      "away_point": -15.5,
+      "away_price": -115,
+      "novig_home_cover": 0.5
+     },
+     "total": {
+      "point": 235.5,
+      "over_price": -115,
+      "under_price": -115,
+      "novig_over": 0.5
+     }
+    },
+    "pinnacle": {
+     "title": "Pinnacle",
+     "last_update": "2026-12-24T00:19:58Z",
+     "ml": {
+      "home": 292,
+      "away": -345,
+      "novig_home": 0.2476
+     },
+     "spread": {
+      "home_point": 10.0,
+      "home_price": -115,
+      "away_point": -10.0,
+      "away_price": 104,
+      "novig_home_cover": 0.5218
+     },
+     "total": {
+      "point": 226.5,
+      "over_price": -111,
       "under_price": -101,
-      "novig_over": 0.5146
+      "novig_over": 0.5115
      }
     }
    }
@@ -736,77 +736,77 @@
    "home": "BOS",
    "n_books": 8,
    "consensus": {
-    "spread_home": -10.0,
-    "total": 216.5,
+    "spread_home": -10.5,
+    "total": 217.5,
     "novig_home_win": 0.79,
     "novig_home_cover": 0.5,
-    "novig_over": 0.51
+    "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
-     "home_point": -10.0,
-     "home_price": -107,
-     "away_point": 10.0,
-     "away_price": -103,
-     "novig_home_cover": 0.5046
+     "home_point": -10.5,
+     "home_price": -104,
+     "away_point": 10.5,
+     "away_price": -106,
+     "novig_home_cover": 0.4977
     },
     "total": {
-     "point": 216.5,
-     "over_price": -111,
-     "under_price": -102,
-     "novig_over": 0.5102
+     "point": 217.5,
+     "over_price": -108,
+     "under_price": -104,
+     "novig_over": 0.5046
     },
     "ml": {
-     "home": -464,
-     "away": 379,
-     "novig_home": 0.7976
+     "home": -453,
+     "away": 371,
+     "novig_home": 0.7942
     }
    },
    "best": {
     "home_spread": {
-     "point": -9.5,
-     "price": -115,
-     "book": "fanduel"
+     "point": -10.5,
+     "price": -105,
+     "book": "espnbet"
     },
     "away_spread": {
      "point": 10.5,
-     "price": -110,
-     "book": "betrivers"
+     "price": -112,
+     "book": "draftkings"
     },
     "over": {
-     "point": 215.5,
-     "price": -114,
+     "point": 216.5,
+     "price": -108,
      "book": "draftkings"
     },
     "under": {
-     "point": 218.5,
-     "price": -115,
+     "point": 217.5,
+     "price": -107,
      "book": "betrivers"
     },
     "home_ml": {
-     "price": -447,
-     "book": "draftkings"
+     "price": -460,
+     "book": "fanduel"
     },
     "away_ml": {
      "price": 375,
-     "book": "betrivers"
+     "book": "betmgm"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -450,
-      "away": 350,
-      "novig_home": 0.7864
+      "home": -460,
+      "away": 360,
+      "novig_home": 0.7907
      },
      "spread": {
-      "home_point": -9.5,
-      "home_price": -115,
-      "away_point": 9.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
+      "home_point": -10.5,
+      "home_price": -106,
+      "away_point": 10.5,
+      "away_price": -114,
+      "novig_home_cover": 0.4913
      },
      "total": {
       "point": 216.5,
@@ -817,33 +817,33 @@
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": -447,
-      "away": 347,
-      "novig_home": 0.7851
+      "home": -463,
+      "away": 358,
+      "novig_home": 0.7902
      },
      "spread": {
       "home_point": -10.5,
-      "home_price": -104,
+      "home_price": -108,
       "away_point": 10.5,
-      "away_price": -116,
-      "novig_home_cover": 0.487
+      "away_price": -112,
+      "novig_home_cover": 0.4957
      },
      "total": {
-      "point": 215.5,
-      "over_price": -114,
-      "under_price": -106,
-      "novig_over": 0.5087
+      "point": 216.5,
+      "over_price": -108,
+      "under_price": -112,
+      "novig_over": 0.4957
      }
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
-      "home": -444,
-      "away": 356,
-      "novig_home": 0.7882
+      "home": -455,
+      "away": 364,
+      "novig_home": 0.7918
      },
      "spread": {
       "home_point": -10.0,
@@ -853,63 +853,19 @@
       "novig_home_cover": 0.5069
      },
      "total": {
-      "point": 216.5,
-      "over_price": -113,
-      "under_price": -102,
-      "novig_over": 0.5123
+      "point": 217.0,
+      "over_price": -107,
+      "under_price": -107,
+      "novig_over": 0.5
      }
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": -450,
-      "away": 340,
-      "novig_home": 0.7826
-     },
-     "spread": {
-      "home_point": -9.5,
-      "home_price": -115,
-      "away_point": 9.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
-     },
-     "total": {
-      "point": 216.5,
-      "over_price": -115,
-      "under_price": -110,
-      "novig_over": 0.5052
-     }
-    },
-    "betrivers": {
-     "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
-     "ml": {
-      "home": -530,
-      "away": 375,
-      "novig_home": 0.7998
-     },
-     "spread": {
-      "home_point": -10.5,
-      "home_price": -113,
-      "away_point": 10.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5032
-     },
-     "total": {
-      "point": 218.5,
-      "over_price": -107,
-      "under_price": -115,
-      "novig_over": 0.4915
-     }
-    },
-    "betmgm": {
-     "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
-     "ml": {
-      "home": -475,
+      "home": -500,
       "away": 360,
-      "novig_home": 0.7917
+      "novig_home": 0.7931
      },
      "spread": {
       "home_point": -10.5,
@@ -919,51 +875,95 @@
       "novig_home_cover": 0.4892
      },
      "total": {
-      "point": 216.5,
-      "over_price": -110,
-      "under_price": -108,
-      "novig_over": 0.5022
+      "point": 217.5,
+      "over_price": -105,
+      "under_price": -115,
+      "novig_over": 0.4892
      }
     },
-    "pinnacle": {
-     "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
-     "ml": {
-      "home": -464,
-      "away": 379,
-      "novig_home": 0.7976
-     },
-     "spread": {
-      "home_point": -10.0,
-      "home_price": -107,
-      "away_point": 10.0,
-      "away_price": -103,
-      "novig_home_cover": 0.5046
-     },
-     "total": {
-      "point": 216.5,
-      "over_price": -111,
-      "under_price": -102,
-      "novig_over": 0.5102
-     }
-    },
-    "bovada": {
-     "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+    "betrivers": {
+     "title": "BetRivers",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
       "home": -500,
       "away": 360,
       "novig_home": 0.7931
      },
      "spread": {
-      "home_point": -10.0,
+      "home_point": -10.5,
+      "home_price": -109,
+      "away_point": 10.5,
+      "away_price": -113,
+      "novig_home_cover": 0.4957
+     },
+     "total": {
+      "point": 217.5,
+      "over_price": -117,
+      "under_price": -107,
+      "novig_over": 0.5105
+     }
+    },
+    "betmgm": {
+     "title": "BetMGM",
+     "last_update": "2026-12-24T00:24:35Z",
+     "ml": {
+      "home": -475,
+      "away": 375,
+      "novig_home": 0.7969
+     },
+     "spread": {
+      "home_point": -10.5,
+      "home_price": -105,
+      "away_point": 10.5,
+      "away_price": -115,
+      "novig_home_cover": 0.4892
+     },
+     "total": {
+      "point": 217.5,
+      "over_price": -105,
+      "under_price": -112,
+      "novig_over": 0.4923
+     }
+    },
+    "pinnacle": {
+     "title": "Pinnacle",
+     "last_update": "2026-12-24T00:24:28Z",
+     "ml": {
+      "home": -453,
+      "away": 371,
+      "novig_home": 0.7942
+     },
+     "spread": {
+      "home_point": -10.5,
+      "home_price": -104,
+      "away_point": 10.5,
+      "away_price": -106,
+      "novig_home_cover": 0.4977
+     },
+     "total": {
+      "point": 217.5,
+      "over_price": -108,
+      "under_price": -104,
+      "novig_over": 0.5046
+     }
+    },
+    "bovada": {
+     "title": "Bovada",
+     "last_update": "2026-12-24T00:24:40Z",
+     "ml": {
+      "home": -480,
+      "away": 350,
+      "novig_home": 0.7883
+     },
+     "spread": {
+      "home_point": -10.5,
       "home_price": -110,
-      "away_point": 10.0,
+      "away_point": 10.5,
       "away_price": -110,
       "novig_home_cover": 0.5
      },
      "total": {
-      "point": 217.0,
+      "point": 217.5,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -979,91 +979,91 @@
    "n_books": 8,
    "consensus": {
     "spread_home": 11.5,
-    "total": 215.5,
-    "novig_home_win": 0.19,
-    "novig_home_cover": 0.5,
+    "total": 216.5,
+    "novig_home_win": 0.2,
+    "novig_home_cover": 0.51,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
      "home_point": 11.0,
-     "home_price": -102,
+     "home_price": -101,
      "away_point": -11.0,
-     "away_price": -108,
-     "novig_home_cover": 0.493
+     "away_price": -110,
+     "novig_home_cover": 0.4896
     },
     "total": {
      "point": 216.0,
-     "over_price": -101,
-     "under_price": -111,
-     "novig_over": 0.4885
+     "over_price": -109,
+     "under_price": -103,
+     "novig_over": 0.5069
     },
     "ml": {
-     "home": 387,
-     "away": -475,
-     "novig_home": 0.1991
+     "home": 393,
+     "away": -484,
+     "novig_home": 0.1966
     }
    },
    "best": {
     "home_spread": {
      "point": 11.5,
-     "price": -110,
+     "price": -107,
      "book": "betrivers"
     },
     "away_spread": {
      "point": -11.5,
-     "price": -105,
-     "book": "betmgm"
+     "price": -104,
+     "book": "fanduel"
     },
     "over": {
-     "point": 214.5,
-     "price": -115,
-     "book": "espnbet"
+     "point": 215.5,
+     "price": -118,
+     "book": "fanduel"
     },
     "under": {
-     "point": 216.5,
-     "price": -113,
+     "point": 217.5,
+     "price": -107,
      "book": "betrivers"
     },
     "home_ml": {
-     "price": 430,
+     "price": 440,
      "book": "betrivers"
     },
     "away_ml": {
-     "price": -525,
-     "book": "betmgm"
+     "price": -490,
+     "book": "fanduel"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": 420,
-      "away": -560,
-      "novig_home": 0.1848
+      "home": 380,
+      "away": -490,
+      "novig_home": 0.2005
      },
      "spread": {
       "home_point": 11.5,
-      "home_price": -112,
+      "home_price": -118,
       "away_point": -11.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5043
+      "away_price": -104,
+      "novig_home_cover": 0.515
      },
      "total": {
       "point": 215.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "over_price": -118,
+      "under_price": -104,
+      "novig_over": 0.515
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": 404,
-      "away": -534,
-      "novig_home": 0.1907
+      "home": 391,
+      "away": -514,
+      "novig_home": 0.1957
      },
      "spread": {
       "home_point": 11.5,
@@ -1073,15 +1073,15 @@
       "novig_home_cover": 0.5065
      },
      "total": {
-      "point": 215.5,
-      "over_price": -109,
-      "under_price": -111,
-      "novig_over": 0.4978
+      "point": 216.5,
+      "over_price": -110,
+      "under_price": -110,
+      "novig_over": 0.5
      }
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
       "home": 390,
       "away": -493,
@@ -1089,13 +1089,13 @@
      },
      "spread": {
       "home_point": 11.0,
-      "home_price": -106,
+      "home_price": -103,
       "away_point": -11.0,
-      "away_price": -106,
-      "novig_home_cover": 0.5
+      "away_price": -109,
+      "novig_home_cover": 0.4931
      },
      "total": {
-      "point": 215.5,
+      "point": 216.0,
       "over_price": -107,
       "under_price": -107,
       "novig_over": 0.5
@@ -1103,7 +1103,7 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
       "home": 400,
       "away": -525,
@@ -1117,7 +1117,7 @@
       "novig_home_cover": 0.5108
      },
      "total": {
-      "point": 215.5,
+      "point": 216.5,
       "over_price": -108,
       "under_price": -110,
       "novig_over": 0.4978
@@ -1125,7 +1125,7 @@
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
       "home": 400,
       "away": -600,
@@ -1139,73 +1139,73 @@
       "novig_home_cover": 0.5108
      },
      "total": {
-      "point": 214.5,
-      "over_price": -115,
-      "under_price": -105,
-      "novig_over": 0.5108
+      "point": 216.5,
+      "over_price": -110,
+      "under_price": -110,
+      "novig_over": 0.5
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": 430,
+      "home": 440,
       "away": -625,
-      "novig_home": 0.1796
+      "novig_home": 0.1768
      },
      "spread": {
       "home_point": 11.5,
-      "home_price": -110,
+      "home_price": -107,
       "away_point": -11.5,
-      "away_price": -112,
-      "novig_home_cover": 0.4979
+      "away_price": -115,
+      "novig_home_cover": 0.4915
      },
      "total": {
-      "point": 216.5,
-      "over_price": -109,
-      "under_price": -113,
-      "novig_over": 0.4957
+      "point": 217.5,
+      "over_price": -115,
+      "under_price": -107,
+      "novig_over": 0.5085
      }
     },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:24:28Z",
      "ml": {
-      "home": 387,
-      "away": -475,
-      "novig_home": 0.1991
+      "home": 393,
+      "away": -484,
+      "novig_home": 0.1966
      },
      "spread": {
       "home_point": 11.0,
-      "home_price": -102,
+      "home_price": -101,
       "away_point": -11.0,
-      "away_price": -108,
-      "novig_home_cover": 0.493
+      "away_price": -110,
+      "novig_home_cover": 0.4896
      },
      "total": {
       "point": 216.0,
-      "over_price": -101,
-      "under_price": -111,
-      "novig_over": 0.4885
+      "over_price": -109,
+      "under_price": -103,
+      "novig_over": 0.5069
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
       "home": 370,
       "away": -510,
       "novig_home": 0.2029
      },
      "spread": {
-      "home_point": 11.0,
-      "home_price": -105,
-      "away_point": -11.0,
-      "away_price": -115,
-      "novig_home_cover": 0.4892
+      "home_point": 11.5,
+      "home_price": -115,
+      "away_point": -11.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
-      "point": 215.5,
+      "point": 216.5,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -1220,92 +1220,92 @@
    "home": "MIA",
    "n_books": 8,
    "consensus": {
-    "spread_home": -9.25,
-    "total": 237.5,
-    "novig_home_win": 0.75,
-    "novig_home_cover": 0.5,
+    "spread_home": -8.5,
+    "total": 236.5,
+    "novig_home_win": 0.74,
+    "novig_home_cover": 0.51,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
-     "home_point": -9.5,
-     "home_price": 100,
-     "away_point": 9.5,
-     "away_price": -110,
-     "novig_home_cover": 0.4884
+     "home_point": -9.0,
+     "home_price": 102,
+     "away_point": 9.0,
+     "away_price": -113,
+     "novig_home_cover": 0.4827
     },
     "total": {
-     "point": 237.5,
-     "over_price": -108,
-     "under_price": -104,
-     "novig_over": 0.5046
+     "point": 236.0,
+     "over_price": -111,
+     "under_price": -101,
+     "novig_over": 0.5115
     },
     "ml": {
-     "home": -338,
-     "away": 287,
-     "novig_home": 0.7491
+     "home": -310,
+     "away": 266,
+     "novig_home": 0.7346
     }
    },
    "best": {
     "home_spread": {
      "point": -8.5,
-     "price": -112,
-     "book": "fanduel"
+     "price": -108,
+     "book": "betmgm"
     },
     "away_spread": {
-     "point": 9.5,
-     "price": -110,
-     "book": "espnbet"
+     "point": 8.5,
+     "price": -102,
+     "book": "betmgm"
     },
     "over": {
-     "point": 237.5,
+     "point": 236.5,
      "price": -108,
      "book": "draftkings"
     },
     "under": {
-     "point": 238.5,
-     "price": -115,
-     "book": "betrivers"
+     "point": 236.5,
+     "price": -110,
+     "book": "fanduel"
     },
     "home_ml": {
      "price": -345,
-     "book": "draftkings"
+     "book": "betrivers"
     },
     "away_ml": {
-     "price": 290,
+     "price": 280,
      "book": "fanduel"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -360,
-      "away": 290,
-      "novig_home": 0.7532
+      "home": -350,
+      "away": 280,
+      "novig_home": 0.7472
      },
      "spread": {
       "home_point": -8.5,
-      "home_price": -112,
+      "home_price": -115,
       "away_point": 8.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5043
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
-      "point": 237.5,
-      "over_price": -114,
-      "under_price": -106,
-      "novig_over": 0.5087
+      "point": 236.5,
+      "over_price": -110,
+      "under_price": -110,
+      "novig_over": 0.5
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": -360,
-      "away": 275,
-      "novig_home": 0.7459
+      "home": -345,
+      "away": 270,
+      "novig_home": 0.7415
      },
      "spread": {
       "home_point": -8.5,
@@ -1315,29 +1315,29 @@
       "novig_home_cover": 0.5064
      },
      "total": {
-      "point": 238.5,
-      "over_price": -107,
-      "under_price": -115,
-      "novig_over": 0.4915
+      "point": 236.5,
+      "over_price": -110,
+      "under_price": -112,
+      "novig_over": 0.4979
      }
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
       "home": -360,
       "away": 280,
       "novig_home": 0.7484
      },
      "spread": {
-      "home_point": -9.5,
-      "home_price": -110,
-      "away_point": 9.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
+      "home_point": -8.5,
+      "home_price": -115,
+      "away_point": 8.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
-      "point": 237.5,
+      "point": 236.5,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -1345,43 +1345,43 @@
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
-      "home": -345,
-      "away": 285,
-      "novig_home": 0.749
+      "home": -331,
+      "away": 274,
+      "novig_home": 0.7418
      },
      "spread": {
-      "home_point": -9.0,
-      "home_price": -106,
-      "away_point": 9.0,
-      "away_price": -106,
-      "novig_home_cover": 0.5
+      "home_point": -8.5,
+      "home_price": -111,
+      "away_point": 8.5,
+      "away_price": -101,
+      "novig_home_cover": 0.5115
      },
      "total": {
-      "point": 237.5,
-      "over_price": -104,
-      "under_price": -110,
-      "novig_over": 0.4932
+      "point": 236.0,
+      "over_price": -107,
+      "under_price": -107,
+      "novig_over": 0.5
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
       "home": -345,
       "away": 276,
       "novig_home": 0.7446
      },
      "spread": {
-      "home_point": -9.5,
-      "home_price": -106,
-      "away_point": 9.5,
-      "away_price": -114,
-      "novig_home_cover": 0.4913
+      "home_point": -8.5,
+      "home_price": -115,
+      "away_point": 8.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
-      "point": 237.5,
+      "point": 236.5,
       "over_price": -108,
       "under_price": -112,
       "novig_over": 0.4957
@@ -1389,21 +1389,21 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
       "home": -350,
-      "away": 280,
-      "novig_home": 0.7472
+      "away": 275,
+      "novig_home": 0.7447
      },
      "spread": {
-      "home_point": -9.5,
-      "home_price": -102,
-      "away_point": 9.5,
-      "away_price": -118,
-      "novig_home_cover": 0.4826
+      "home_point": -8.5,
+      "home_price": -108,
+      "away_point": 8.5,
+      "away_price": -102,
+      "novig_home_cover": 0.507
      },
      "total": {
-      "point": 237.5,
+      "point": 236.5,
       "over_price": -108,
       "under_price": -110,
       "novig_over": 0.4978
@@ -1411,43 +1411,43 @@
     },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:24:28Z",
      "ml": {
-      "home": -338,
-      "away": 287,
-      "novig_home": 0.7491
+      "home": -310,
+      "away": 266,
+      "novig_home": 0.7346
      },
      "spread": {
-      "home_point": -9.5,
-      "home_price": 100,
-      "away_point": 9.5,
-      "away_price": -110,
-      "novig_home_cover": 0.4884
+      "home_point": -9.0,
+      "home_price": 102,
+      "away_point": 9.0,
+      "away_price": -113,
+      "novig_home_cover": 0.4827
      },
      "total": {
-      "point": 237.5,
-      "over_price": -108,
-      "under_price": -104,
-      "novig_over": 0.5046
+      "point": 236.0,
+      "over_price": -111,
+      "under_price": -101,
+      "novig_over": 0.5115
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
-      "home": -350,
-      "away": 275,
-      "novig_home": 0.7447
+      "home": -320,
+      "away": 260,
+      "novig_home": 0.7328
      },
      "spread": {
-      "home_point": -9.0,
-      "home_price": -115,
-      "away_point": 9.0,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
+      "home_point": -8.5,
+      "home_price": -110,
+      "away_point": 8.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5
      },
      "total": {
-      "point": 237.5,
+      "point": 236.5,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -1462,185 +1462,75 @@
    "home": "PHI",
    "n_books": 8,
    "consensus": {
-    "spread_home": 5.5,
+    "spread_home": 6.5,
     "total": 225.5,
-    "novig_home_win": 0.35,
+    "novig_home_win": 0.31,
     "novig_home_cover": 0.5,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
-     "home_point": 5.5,
-     "home_price": -108,
-     "away_point": -5.5,
-     "away_price": -102,
-     "novig_home_cover": 0.507
+     "home_point": 6.5,
+     "home_price": -103,
+     "away_point": -6.5,
+     "away_price": -107,
+     "novig_home_cover": 0.4954
     },
     "total": {
-     "point": 224.5,
+     "point": 225.5,
      "over_price": -108,
      "under_price": -104,
      "novig_over": 0.5046
     },
     "ml": {
-     "home": 179,
-     "away": -201,
-     "novig_home": 0.3493
+     "home": 214,
+     "away": -244,
+     "novig_home": 0.3099
     }
    },
    "best": {
     "home_spread": {
-     "point": 5.5,
-     "price": -106,
-     "book": "fanduel"
+     "point": 6.5,
+     "price": -107,
+     "book": "betrivers"
     },
     "away_spread": {
-     "point": -5.5,
+     "point": -6.5,
      "price": -110,
-     "book": "betmgm"
+     "book": "fanduel"
     },
     "over": {
      "point": 224.5,
-     "price": -110,
+     "price": -108,
      "book": "draftkings"
     },
     "under": {
      "point": 225.5,
-     "price": -112,
-     "book": "betmgm"
+     "price": -110,
+     "book": "espnbet"
     },
     "home_ml": {
-     "price": 181,
-     "book": "draftkings"
+     "price": 210,
+     "book": "betmgm"
     },
     "away_ml": {
-     "price": -200,
-     "book": "fanduel"
+     "price": -249,
+     "book": "draftkings"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": 168,
-      "away": -200,
-      "novig_home": 0.3589
+      "home": 205,
+      "away": -250,
+      "novig_home": 0.3146
      },
      "spread": {
-      "home_point": 5.5,
-      "home_price": -106,
-      "away_point": -5.5,
-      "away_price": -114,
-      "novig_home_cover": 0.4913
-     },
-     "total": {
-      "point": 224.5,
-      "over_price": -112,
-      "under_price": -108,
-      "novig_over": 0.5043
-     }
-    },
-    "draftkings": {
-     "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
-     "ml": {
-      "home": 181,
-      "away": -218,
-      "novig_home": 0.3417
-     },
-     "spread": {
-      "home_point": 5.5,
-      "home_price": -108,
-      "away_point": -5.5,
-      "away_price": -112,
-      "novig_home_cover": 0.4957
-     },
-     "total": {
-      "point": 224.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
-     }
-    },
-    "lowvig": {
-     "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
-     "ml": {
-      "home": 185,
-      "away": -214,
-      "novig_home": 0.3399
-     },
-     "spread": {
-      "home_point": 5.5,
-      "home_price": -103,
-      "away_point": -5.5,
-      "away_price": -109,
-      "novig_home_cover": 0.4931
-     },
-     "total": {
-      "point": 225.5,
-      "over_price": -107,
-      "under_price": -107,
-      "novig_over": 0.5
-     }
-    },
-    "betrivers": {
-     "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
-     "ml": {
-      "home": 180,
-      "away": -225,
-      "novig_home": 0.3403
-     },
-     "spread": {
-      "home_point": 5.5,
-      "home_price": -109,
-      "away_point": -5.5,
-      "away_price": -113,
-      "novig_home_cover": 0.4957
-     },
-     "total": {
-      "point": 225.5,
-      "over_price": -109,
-      "under_price": -113,
-      "novig_over": 0.4957
-     }
-    },
-    "betmgm": {
-     "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
-     "ml": {
-      "home": 175,
-      "away": -210,
-      "novig_home": 0.3493
-     },
-     "spread": {
-      "home_point": 5.5,
-      "home_price": -108,
-      "away_point": -5.5,
-      "away_price": -110,
-      "novig_home_cover": 0.4978
-     },
-     "total": {
-      "point": 225.5,
-      "over_price": -105,
-      "under_price": -112,
-      "novig_over": 0.4923
-     }
-    },
-    "espnbet": {
-     "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
-     "ml": {
-      "home": 180,
-      "away": -215,
-      "novig_home": 0.3435
-     },
-     "spread": {
-      "home_point": 5.5,
+      "home_point": 6.5,
       "home_price": -110,
-      "away_point": -5.5,
+      "away_point": -6.5,
       "away_price": -110,
       "novig_home_cover": 0.5
      },
@@ -1651,23 +1541,133 @@
       "novig_over": 0.4892
      }
     },
-    "pinnacle": {
-     "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+    "draftkings": {
+     "title": "DraftKings",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": 179,
-      "away": -201,
-      "novig_home": 0.3493
+      "home": 205,
+      "away": -249,
+      "novig_home": 0.3149
      },
      "spread": {
-      "home_point": 5.5,
+      "home_point": 6.5,
       "home_price": -108,
-      "away_point": -5.5,
-      "away_price": -102,
-      "novig_home_cover": 0.507
+      "away_point": -6.5,
+      "away_price": -112,
+      "novig_home_cover": 0.4957
      },
      "total": {
       "point": 224.5,
+      "over_price": -108,
+      "under_price": -112,
+      "novig_over": 0.4957
+     }
+    },
+    "lowvig": {
+     "title": "LowVig.ag",
+     "last_update": "2026-12-24T00:24:27Z",
+     "ml": {
+      "home": 210,
+      "away": -248,
+      "novig_home": 0.3116
+     },
+     "spread": {
+      "home_point": 6.5,
+      "home_price": -105,
+      "away_point": -6.5,
+      "away_price": -107,
+      "novig_home_cover": 0.4977
+     },
+     "total": {
+      "point": 225.0,
+      "over_price": -109,
+      "under_price": -105,
+      "novig_over": 0.5045
+     }
+    },
+    "betrivers": {
+     "title": "BetRivers",
+     "last_update": "2026-12-24T00:24:04Z",
+     "ml": {
+      "home": 205,
+      "away": -265,
+      "novig_home": 0.3111
+     },
+     "spread": {
+      "home_point": 6.5,
+      "home_price": -107,
+      "away_point": -6.5,
+      "away_price": -115,
+      "novig_home_cover": 0.4915
+     },
+     "total": {
+      "point": 225.5,
+      "over_price": -109,
+      "under_price": -113,
+      "novig_over": 0.4957
+     }
+    },
+    "betmgm": {
+     "title": "BetMGM",
+     "last_update": "2026-12-24T00:24:35Z",
+     "ml": {
+      "home": 210,
+      "away": -250,
+      "novig_home": 0.3111
+     },
+     "spread": {
+      "home_point": 6.5,
+      "home_price": -108,
+      "away_point": -6.5,
+      "away_price": -110,
+      "novig_home_cover": 0.4978
+     },
+     "total": {
+      "point": 224.5,
+      "over_price": -110,
+      "under_price": -108,
+      "novig_over": 0.5022
+     }
+    },
+    "espnbet": {
+     "title": "theScore Bet",
+     "last_update": "2026-12-24T00:24:14Z",
+     "ml": {
+      "home": 210,
+      "away": -250,
+      "novig_home": 0.3111
+     },
+     "spread": {
+      "home_point": 6.5,
+      "home_price": -110,
+      "away_point": -6.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5
+     },
+     "total": {
+      "point": 225.5,
+      "over_price": -110,
+      "under_price": -110,
+      "novig_over": 0.5
+     }
+    },
+    "pinnacle": {
+     "title": "Pinnacle",
+     "last_update": "2026-12-24T00:24:28Z",
+     "ml": {
+      "home": 214,
+      "away": -244,
+      "novig_home": 0.3099
+     },
+     "spread": {
+      "home_point": 6.5,
+      "home_price": -103,
+      "away_point": -6.5,
+      "away_price": -107,
+      "novig_home_cover": 0.4954
+     },
+     "total": {
+      "point": 225.5,
       "over_price": -108,
       "under_price": -104,
       "novig_over": 0.5046
@@ -1675,16 +1675,16 @@
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
-      "home": 175,
-      "away": -210,
-      "novig_home": 0.3493
+      "home": 210,
+      "away": -250,
+      "novig_home": 0.3111
      },
      "spread": {
-      "home_point": 5.5,
+      "home_point": 6.5,
       "home_price": -110,
-      "away_point": -5.5,
+      "away_point": -6.5,
       "away_price": -110,
       "novig_home_cover": 0.5
      },
@@ -1704,124 +1704,124 @@
    "home": "NYK",
    "n_books": 8,
    "consensus": {
-    "spread_home": -6.5,
-    "total": 223.5,
-    "novig_home_win": 0.68,
-    "novig_home_cover": 0.49,
+    "spread_home": -8.5,
+    "total": 226.5,
+    "novig_home_win": 0.73,
+    "novig_home_cover": 0.5,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
-     "home_point": -6.0,
-     "home_price": -109,
-     "away_point": 6.0,
-     "away_price": -103,
-     "novig_home_cover": 0.5069
+     "home_point": -8.5,
+     "home_price": -103,
+     "away_point": 8.5,
+     "away_price": -107,
+     "novig_home_cover": 0.4954
     },
     "total": {
-     "point": 223.5,
-     "over_price": -114,
-     "under_price": -101,
-     "novig_over": 0.5146
+     "point": 226.5,
+     "over_price": -107,
+     "under_price": -105,
+     "novig_over": 0.5023
     },
     "ml": {
-     "home": -234,
-     "away": 200,
-     "novig_home": 0.6776
+     "home": -305,
+     "away": 261,
+     "novig_home": 0.7311
     }
    },
    "best": {
     "home_spread": {
-     "point": -6.5,
-     "price": 100,
-     "book": "espnbet"
+     "point": -8.5,
+     "price": -105,
+     "book": "betmgm"
     },
     "away_spread": {
-     "point": 6.5,
-     "price": -112,
-     "book": "fanduel"
+     "point": 8.5,
+     "price": -110,
+     "book": "espnbet"
     },
     "over": {
-     "point": 223.5,
+     "point": 226.5,
      "price": -110,
      "book": "betmgm"
     },
     "under": {
-     "point": 224.5,
-     "price": -113,
+     "point": 227.5,
+     "price": -110,
      "book": "betrivers"
     },
     "home_ml": {
-     "price": -230,
-     "book": "espnbet"
+     "price": -300,
+     "book": "betmgm"
     },
     "away_ml": {
-     "price": 205,
+     "price": 265,
      "book": "fanduel"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -250,
-      "away": 205,
-      "novig_home": 0.6854
+      "home": -330,
+      "away": 265,
+      "novig_home": 0.7369
      },
      "spread": {
-      "home_point": -6.5,
-      "home_price": -108,
-      "away_point": 6.5,
-      "away_price": -112,
-      "novig_home_cover": 0.4957
+      "home_point": -8.5,
+      "home_price": -106,
+      "away_point": 8.5,
+      "away_price": -114,
+      "novig_home_cover": 0.4913
      },
      "total": {
-      "point": 223.5,
-      "over_price": -112,
-      "under_price": -108,
-      "novig_over": 0.5043
+      "point": 226.5,
+      "over_price": -115,
+      "under_price": -105,
+      "novig_over": 0.5108
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": -250,
-      "away": 200,
-      "novig_home": 0.6818
+      "home": -335,
+      "away": 265,
+      "novig_home": 0.7376
      },
      "spread": {
-      "home_point": -6.5,
-      "home_price": -105,
-      "away_point": 6.5,
-      "away_price": -118,
-      "novig_home_cover": 0.4862
+      "home_point": -8.5,
+      "home_price": -106,
+      "away_point": 8.5,
+      "away_price": -117,
+      "novig_home_cover": 0.4883
      },
      "total": {
-      "point": 224.5,
-      "over_price": -110,
-      "under_price": -113,
-      "novig_over": 0.4968
+      "point": 227.5,
+      "over_price": -112,
+      "under_price": -110,
+      "novig_over": 0.5021
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": -242,
-      "away": 200,
-      "novig_home": 0.6798
+      "home": -311,
+      "away": 252,
+      "novig_home": 0.727
      },
      "spread": {
-      "home_point": -6.5,
-      "home_price": -104,
-      "away_point": 6.5,
-      "away_price": -116,
-      "novig_home_cover": 0.487
+      "home_point": -8.5,
+      "home_price": -108,
+      "away_point": 8.5,
+      "away_price": -112,
+      "novig_home_cover": 0.4957
      },
      "total": {
-      "point": 223.5,
+      "point": 226.5,
       "over_price": -112,
       "under_price": -108,
       "novig_over": 0.5043
@@ -1829,43 +1829,43 @@
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
-      "home": -232,
-      "away": 198,
-      "novig_home": 0.6756
+      "home": -307,
+      "away": 256,
+      "novig_home": 0.7287
      },
      "spread": {
-      "home_point": -6.0,
+      "home_point": -8.0,
       "home_price": -109,
-      "away_point": 6.0,
+      "away_point": 8.0,
       "away_price": -103,
       "novig_home_cover": 0.5069
      },
      "total": {
-      "point": 224.0,
-      "over_price": -102,
-      "under_price": -113,
-      "novig_over": 0.4877
+      "point": 226.5,
+      "over_price": -107,
+      "under_price": -107,
+      "novig_over": 0.5
      }
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": -235,
-      "away": 200,
-      "novig_home": 0.6779
+      "home": -300,
+      "away": 250,
+      "novig_home": 0.7241
      },
      "spread": {
-      "home_point": -6.5,
-      "home_price": -102,
-      "away_point": 6.5,
-      "away_price": -118,
-      "novig_home_cover": 0.4826
+      "home_point": -8.5,
+      "home_price": -105,
+      "away_point": 8.5,
+      "away_price": -112,
+      "novig_home_cover": 0.4923
      },
      "total": {
-      "point": 223.5,
+      "point": 226.5,
       "over_price": -110,
       "under_price": -108,
       "novig_over": 0.5022
@@ -1873,21 +1873,21 @@
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": -230,
-      "away": 195,
-      "novig_home": 0.6728
+      "home": -300,
+      "away": 250,
+      "novig_home": 0.7241
      },
      "spread": {
-      "home_point": -6.5,
-      "home_price": 100,
-      "away_point": 6.5,
-      "away_price": -120,
-      "novig_home_cover": 0.4783
+      "home_point": -8.5,
+      "home_price": -110,
+      "away_point": 8.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5
      },
      "total": {
-      "point": 223.5,
+      "point": 226.5,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -1895,43 +1895,43 @@
     },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:24:28Z",
      "ml": {
-      "home": -234,
-      "away": 200,
-      "novig_home": 0.6776
+      "home": -305,
+      "away": 261,
+      "novig_home": 0.7311
      },
      "spread": {
-      "home_point": -6.0,
-      "home_price": -109,
-      "away_point": 6.0,
-      "away_price": -103,
-      "novig_home_cover": 0.5069
+      "home_point": -8.5,
+      "home_price": -103,
+      "away_point": 8.5,
+      "away_price": -107,
+      "novig_home_cover": 0.4954
      },
      "total": {
-      "point": 223.5,
-      "over_price": -114,
-      "under_price": -101,
-      "novig_over": 0.5146
+      "point": 226.5,
+      "over_price": -107,
+      "under_price": -105,
+      "novig_over": 0.5023
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
-      "home": -240,
-      "away": 200,
-      "novig_home": 0.6792
+      "home": -300,
+      "away": 250,
+      "novig_home": 0.7241
      },
      "spread": {
-      "home_point": -6.0,
+      "home_point": -8.0,
       "home_price": -115,
-      "away_point": 6.0,
+      "away_point": 8.0,
       "away_price": -105,
       "novig_home_cover": 0.5108
      },
      "total": {
-      "point": 224.0,
+      "point": 226.5,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -1947,201 +1947,69 @@
    "n_books": 8,
    "consensus": {
     "spread_home": -6.5,
-    "total": 217.5,
-    "novig_home_win": 0.7,
+    "total": 218.5,
+    "novig_home_win": 0.68,
     "novig_home_cover": 0.51,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
-     "home_point": -7.0,
-     "home_price": -103,
-     "away_point": 7.0,
-     "away_price": -107,
-     "novig_home_cover": 0.4954
+     "home_point": -6.0,
+     "home_price": -113,
+     "away_point": 6.0,
+     "away_price": 101,
+     "novig_home_cover": 0.5161
     },
     "total": {
-     "point": 217.0,
-     "over_price": -105,
-     "under_price": -107,
-     "novig_over": 0.4977
+     "point": 218.0,
+     "over_price": -109,
+     "under_price": -105,
+     "novig_over": 0.5045
     },
     "ml": {
-     "home": -256,
-     "away": 224,
-     "novig_home": 0.6997
+     "home": -239,
+     "away": 205,
+     "novig_home": 0.6826
     }
    },
    "best": {
     "home_spread": {
      "point": -6.5,
-     "price": -108,
+     "price": -109,
      "book": "betrivers"
     },
     "away_spread": {
-     "point": 7.5,
-     "price": -120,
-     "book": "espnbet"
+     "point": 6.5,
+     "price": -105,
+     "book": "fanduel"
     },
     "over": {
-     "point": 216.5,
-     "price": -118,
-     "book": "fanduel"
+     "point": 218.5,
+     "price": -108,
+     "book": "draftkings"
     },
     "under": {
-     "point": 217.5,
-     "price": -108,
-     "book": "betmgm"
-    },
-    "home_ml": {
-     "price": -255,
+     "point": 218.5,
+     "price": -106,
      "book": "fanduel"
     },
-    "away_ml": {
-     "price": 220,
+    "home_ml": {
+     "price": -230,
      "book": "espnbet"
+    },
+    "away_ml": {
+     "price": 210,
+     "book": "betrivers"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -255,
-      "away": 210,
-      "novig_home": 0.6901
-     },
-     "spread": {
-      "home_point": -6.5,
-      "home_price": -118,
-      "away_point": 6.5,
-      "away_price": -104,
-      "novig_home_cover": 0.515
-     },
-     "total": {
-      "point": 216.5,
-      "over_price": -118,
-      "under_price": -104,
-      "novig_over": 0.515
-     }
-    },
-    "betrivers": {
-     "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
-     "ml": {
-      "home": -265,
-      "away": 210,
-      "novig_home": 0.6924
-     },
-     "spread": {
-      "home_point": -6.5,
-      "home_price": -108,
-      "away_point": 6.5,
-      "away_price": -114,
-      "novig_home_cover": 0.4936
-     },
-     "total": {
-      "point": 217.5,
-      "over_price": -113,
-      "under_price": -110,
-      "novig_over": 0.5032
-     }
-    },
-    "espnbet": {
-     "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
-     "ml": {
-      "home": -270,
-      "away": 220,
-      "novig_home": 0.7002
-     },
-     "spread": {
-      "home_point": -7.5,
-      "home_price": 100,
-      "away_point": 7.5,
-      "away_price": -120,
-      "novig_home_cover": 0.4783
-     },
-     "total": {
-      "point": 217.5,
-      "over_price": -105,
-      "under_price": -115,
-      "novig_over": 0.4892
-     }
-    },
-    "draftkings": {
-     "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
-     "ml": {
-      "home": -265,
-      "away": 217,
-      "novig_home": 0.6971
-     },
-     "spread": {
-      "home_point": -6.5,
-      "home_price": -116,
-      "away_point": 6.5,
-      "away_price": -104,
-      "novig_home_cover": 0.513
-     },
-     "total": {
-      "point": 217.5,
-      "over_price": -107,
-      "under_price": -113,
-      "novig_over": 0.4935
-     }
-    },
-    "lowvig": {
-     "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
-     "ml": {
-      "home": -263,
-      "away": 222,
-      "novig_home": 0.7
-     },
-     "spread": {
-      "home_point": -7.0,
-      "home_price": -106,
-      "away_point": 7.0,
-      "away_price": -106,
-      "novig_home_cover": 0.5
-     },
-     "total": {
-      "point": 217.0,
-      "over_price": -107,
-      "under_price": -107,
-      "novig_over": 0.5
-     }
-    },
-    "betmgm": {
-     "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
-     "ml": {
-      "home": -275,
-      "away": 220,
-      "novig_home": 0.7012
-     },
-     "spread": {
-      "home_point": -6.5,
-      "home_price": -115,
-      "away_point": 6.5,
-      "away_price": -102,
-      "novig_home_cover": 0.5144
-     },
-     "total": {
-      "point": 217.5,
-      "over_price": -110,
-      "under_price": -108,
-      "novig_over": 0.5022
-     }
-    },
-    "bovada": {
-     "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
-     "ml": {
-      "home": -260,
-      "away": 215,
-      "novig_home": 0.6947
+      "home": -240,
+      "away": 198,
+      "novig_home": 0.6778
      },
      "spread": {
       "home_point": -6.5,
@@ -2151,7 +2019,139 @@
       "novig_home_cover": 0.5108
      },
      "total": {
-      "point": 217.5,
+      "point": 218.5,
+      "over_price": -114,
+      "under_price": -106,
+      "novig_over": 0.5087
+     }
+    },
+    "betrivers": {
+     "title": "BetRivers",
+     "last_update": "2026-12-24T00:24:04Z",
+     "ml": {
+      "home": -265,
+      "away": 210,
+      "novig_home": 0.6924
+     },
+     "spread": {
+      "home_point": -6.5,
+      "home_price": -109,
+      "away_point": 6.5,
+      "away_price": -114,
+      "novig_home_cover": 0.4947
+     },
+     "total": {
+      "point": 218.5,
+      "over_price": -110,
+      "under_price": -112,
+      "novig_over": 0.4979
+     }
+    },
+    "espnbet": {
+     "title": "theScore Bet",
+     "last_update": "2026-12-24T00:24:14Z",
+     "ml": {
+      "home": -230,
+      "away": 195,
+      "novig_home": 0.6728
+     },
+     "spread": {
+      "home_point": -6.5,
+      "home_price": -110,
+      "away_point": 6.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5
+     },
+     "total": {
+      "point": 218.5,
+      "over_price": -110,
+      "under_price": -110,
+      "novig_over": 0.5
+     }
+    },
+    "draftkings": {
+     "title": "DraftKings",
+     "last_update": "2026-12-24T00:24:26Z",
+     "ml": {
+      "home": -249,
+      "away": 205,
+      "novig_home": 0.6851
+     },
+     "spread": {
+      "home_point": -6.5,
+      "home_price": -115,
+      "away_point": 6.5,
+      "away_price": -106,
+      "novig_home_cover": 0.5097
+     },
+     "total": {
+      "point": 218.5,
+      "over_price": -108,
+      "under_price": -112,
+      "novig_over": 0.4957
+     }
+    },
+    "lowvig": {
+     "title": "LowVig.ag",
+     "last_update": "2026-12-24T00:24:27Z",
+     "ml": {
+      "home": -253,
+      "away": 214,
+      "novig_home": 0.6924
+     },
+     "spread": {
+      "home_point": -6.5,
+      "home_price": -110,
+      "away_point": 6.5,
+      "away_price": -102,
+      "novig_home_cover": 0.5092
+     },
+     "total": {
+      "point": 218.5,
+      "over_price": -107,
+      "under_price": -107,
+      "novig_over": 0.5
+     }
+    },
+    "betmgm": {
+     "title": "BetMGM",
+     "last_update": "2026-12-24T00:24:35Z",
+     "ml": {
+      "home": -235,
+      "away": 195,
+      "novig_home": 0.6742
+     },
+     "spread": {
+      "home_point": -6.5,
+      "home_price": -110,
+      "away_point": 6.5,
+      "away_price": -108,
+      "novig_home_cover": 0.5022
+     },
+     "total": {
+      "point": 218.5,
+      "over_price": -108,
+      "under_price": -110,
+      "novig_over": 0.4978
+     }
+    },
+    "bovada": {
+     "title": "Bovada",
+     "last_update": "2026-12-24T00:24:40Z",
+     "ml": {
+      "home": -245,
+      "away": 205,
+      "novig_home": 0.6841
+     },
+     "spread": {
+      "home_point": -6.5,
+      "home_price": -110,
+      "away_point": 6.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5
+     },
+     "total": {
+      "point": 218.0,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -2159,24 +2159,24 @@
     },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:24:28Z",
      "ml": {
-      "home": -256,
-      "away": 224,
-      "novig_home": 0.6997
+      "home": -239,
+      "away": 205,
+      "novig_home": 0.6826
      },
      "spread": {
-      "home_point": -7.0,
-      "home_price": -103,
-      "away_point": 7.0,
-      "away_price": -107,
-      "novig_home_cover": 0.4954
+      "home_point": -6.0,
+      "home_price": -113,
+      "away_point": 6.0,
+      "away_price": 101,
+      "novig_home_cover": 0.5161
      },
      "total": {
-      "point": 217.0,
-      "over_price": -105,
-      "under_price": -107,
-      "novig_over": 0.4977
+      "point": 218.0,
+      "over_price": -109,
+      "under_price": -105,
+      "novig_over": 0.5045
      }
     }
    }
@@ -2188,168 +2188,168 @@
    "home": "MIL",
    "n_books": 8,
    "consensus": {
-    "spread_home": 10.5,
-    "total": 228.5,
-    "novig_home_win": 0.22,
-    "novig_home_cover": 0.51,
+    "spread_home": 11.5,
+    "total": 227.75,
+    "novig_home_win": 0.19,
+    "novig_home_cover": 0.49,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
-     "home_point": 10.5,
-     "home_price": -112,
-     "away_point": -10.5,
-     "away_price": 100,
-     "novig_home_cover": 0.5138
+     "home_point": 11.5,
+     "home_price": 101,
+     "away_point": -11.5,
+     "away_price": -112,
+     "novig_home_cover": 0.485
     },
     "total": {
-     "point": 228.0,
-     "over_price": -118,
-     "under_price": 103,
-     "novig_over": 0.5235
+     "point": 227.0,
+     "over_price": -115,
+     "under_price": 102,
+     "novig_over": 0.5193
     },
     "ml": {
-     "home": 339,
-     "away": -425,
-     "novig_home": 0.2196
+     "home": 405,
+     "away": -502,
+     "novig_home": 0.1919
     }
    },
    "best": {
     "home_spread": {
-     "point": 10.5,
-     "price": -114,
-     "book": "draftkings"
+     "point": 11.5,
+     "price": -105,
+     "book": "betrivers"
     },
     "away_spread": {
-     "point": -9.5,
-     "price": -114,
-     "book": "fanduel"
+     "point": -11.5,
+     "price": -110,
+     "book": "espnbet"
     },
     "over": {
-     "point": 227.5,
-     "price": -114,
-     "book": "betrivers"
+     "point": 226.5,
+     "price": -115,
+     "book": "draftkings"
     },
     "under": {
      "point": 228.5,
-     "price": -108,
-     "book": "betmgm"
+     "price": -114,
+     "book": "betrivers"
     },
     "home_ml": {
-     "price": 350,
+     "price": 440,
      "book": "betrivers"
     },
     "away_ml": {
-     "price": -421,
+     "price": -517,
      "book": "draftkings"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:00:37Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": 340,
-      "away": -430,
-      "novig_home": 0.2188
+      "home": 420,
+      "away": -560,
+      "novig_home": 0.1848
      },
      "spread": {
-      "home_point": 9.5,
-      "home_price": -106,
-      "away_point": -9.5,
-      "away_price": -114,
-      "novig_home_cover": 0.4913
+      "home_point": 11.5,
+      "home_price": -108,
+      "away_point": -11.5,
+      "away_price": -112,
+      "novig_home_cover": 0.4957
      },
      "total": {
       "point": 228.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "over_price": -105,
+      "under_price": -115,
+      "novig_over": 0.4892
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": 330,
-      "away": -421,
-      "novig_home": 0.2235
+      "home": 393,
+      "away": -517,
+      "novig_home": 0.1949
      },
      "spread": {
-      "home_point": 10.5,
-      "home_price": -114,
-      "away_point": -10.5,
-      "away_price": -106,
-      "novig_home_cover": 0.5087
+      "home_point": 11.5,
+      "home_price": -108,
+      "away_point": -11.5,
+      "away_price": -112,
+      "novig_home_cover": 0.4957
      },
      "total": {
-      "point": 228.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "point": 226.5,
+      "over_price": -115,
+      "under_price": -105,
+      "novig_over": 0.5108
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": 350,
-      "away": -480,
-      "novig_home": 0.2117
+      "home": 440,
+      "away": -625,
+      "novig_home": 0.1768
      },
      "spread": {
-      "home_point": 10.5,
-      "home_price": -115,
-      "away_point": -10.5,
-      "away_price": -107,
-      "novig_home_cover": 0.5085
+      "home_point": 11.5,
+      "home_price": -105,
+      "away_point": -11.5,
+      "away_price": -118,
+      "novig_home_cover": 0.4862
      },
      "total": {
-      "point": 227.5,
-      "over_price": -114,
-      "under_price": -109,
-      "novig_over": 0.5053
+      "point": 228.5,
+      "over_price": -108,
+      "under_price": -114,
+      "novig_over": 0.4936
      }
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": 340,
-      "away": -450,
-      "novig_home": 0.2174
+      "home": 400,
+      "away": -600,
+      "novig_home": 0.1892
      },
      "spread": {
-      "home_point": 10.5,
-      "home_price": -115,
-      "away_point": -10.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
+      "home_point": 11.5,
+      "home_price": -110,
+      "away_point": -11.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5
      },
      "total": {
-      "point": 228.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "point": 227.5,
+      "over_price": -105,
+      "under_price": -115,
+      "novig_over": 0.4892
      }
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
-      "home": 340,
-      "away": -420,
-      "novig_home": 0.2196
+      "home": 408,
+      "away": -518,
+      "novig_home": 0.1902
      },
      "spread": {
-      "home_point": 10.5,
-      "home_price": -108,
-      "away_point": -10.5,
-      "away_price": -104,
-      "novig_home_cover": 0.5046
+      "home_point": 11.5,
+      "home_price": -101,
+      "away_point": -11.5,
+      "away_price": -111,
+      "novig_home_cover": 0.4885
      },
      "total": {
-      "point": 228.5,
+      "point": 228.0,
       "over_price": -107,
       "under_price": -107,
       "novig_over": 0.5
@@ -2357,65 +2357,65 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": 340,
-      "away": -450,
-      "novig_home": 0.2174
+      "home": 400,
+      "away": -525,
+      "novig_home": 0.1923
      },
      "spread": {
-      "home_point": 10.5,
-      "home_price": -118,
-      "away_point": -10.5,
-      "away_price": -102,
-      "novig_home_cover": 0.5174
-     },
-     "total": {
-      "point": 228.5,
-      "over_price": -110,
-      "under_price": -108,
-      "novig_over": 0.5022
-     }
-    },
-    "pinnacle": {
-     "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
-     "ml": {
-      "home": 339,
-      "away": -425,
-      "novig_home": 0.2196
-     },
-     "spread": {
-      "home_point": 10.5,
-      "home_price": -112,
-      "away_point": -10.5,
-      "away_price": 100,
-      "novig_home_cover": 0.5138
-     },
-     "total": {
-      "point": 228.0,
-      "over_price": -118,
-      "under_price": 103,
-      "novig_over": 0.5235
-     }
-    },
-    "bovada": {
-     "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
-     "ml": {
-      "home": 330,
-      "away": -440,
-      "novig_home": 0.222
-     },
-     "spread": {
-      "home_point": 10.0,
+      "home_point": 11.5,
       "home_price": -105,
-      "away_point": -10.0,
+      "away_point": -11.5,
       "away_price": -115,
       "novig_home_cover": 0.4892
      },
      "total": {
-      "point": 229.0,
+      "point": 227.5,
+      "over_price": -108,
+      "under_price": -110,
+      "novig_over": 0.4978
+     }
+    },
+    "pinnacle": {
+     "title": "Pinnacle",
+     "last_update": "2026-12-24T00:24:28Z",
+     "ml": {
+      "home": 405,
+      "away": -502,
+      "novig_home": 0.1919
+     },
+     "spread": {
+      "home_point": 11.5,
+      "home_price": 101,
+      "away_point": -11.5,
+      "away_price": -112,
+      "novig_home_cover": 0.485
+     },
+     "total": {
+      "point": 227.0,
+      "over_price": -115,
+      "under_price": 102,
+      "novig_over": 0.5193
+     }
+    },
+    "bovada": {
+     "title": "Bovada",
+     "last_update": "2026-12-24T00:24:40Z",
+     "ml": {
+      "home": 375,
+      "away": -525,
+      "novig_home": 0.2004
+     },
+     "spread": {
+      "home_point": 12.0,
+      "home_price": -115,
+      "away_point": -12.0,
+      "away_price": -105,
+      "novig_home_cover": 0.5108
+     },
+     "total": {
+      "point": 228.0,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -2430,99 +2430,99 @@
    "home": "NOP",
    "n_books": 8,
    "consensus": {
-    "spread_home": 1.75,
-    "total": 226.25,
-    "novig_home_win": 0.46,
-    "novig_home_cover": 0.49,
-    "novig_over": 0.49
+    "spread_home": 2.5,
+    "total": 226.5,
+    "novig_home_win": 0.44,
+    "novig_home_cover": 0.5,
+    "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
      "home_point": 2.0,
-     "home_price": -105,
+     "home_price": 100,
      "away_point": -2.0,
-     "away_price": -107,
-     "novig_home_cover": 0.4977
+     "away_price": -111,
+     "novig_home_cover": 0.4873
     },
     "total": {
      "point": 226.0,
-     "over_price": -101,
-     "under_price": -114,
-     "novig_over": 0.4854
+     "over_price": -106,
+     "under_price": -106,
+     "novig_over": 0.5
     },
     "ml": {
-     "home": 114,
-     "away": -129,
-     "novig_home": 0.4534
+     "home": 122,
+     "away": -135,
+     "novig_home": 0.4395
     }
    },
    "best": {
     "home_spread": {
      "point": 2.5,
-     "price": -116,
-     "book": "draftkings"
-    },
-    "away_spread": {
-     "point": -1.5,
-     "price": -115,
+     "price": -110,
      "book": "espnbet"
     },
-    "over": {
-     "point": 225.5,
-     "price": -110,
+    "away_spread": {
+     "point": -2.5,
+     "price": -105,
      "book": "betmgm"
+    },
+    "over": {
+     "point": 226.5,
+     "price": -105,
+     "book": "espnbet"
     },
     "under": {
      "point": 226.5,
-     "price": -112,
-     "book": "betrivers"
+     "price": -110,
+     "book": "betmgm"
     },
     "home_ml": {
      "price": 120,
      "book": "fanduel"
     },
     "away_ml": {
-     "price": -129,
+     "price": -140,
      "book": "draftkings"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
       "home": 120,
       "away": -142,
       "novig_home": 0.4365
      },
      "spread": {
-      "home_point": 1.5,
-      "home_price": -104,
-      "away_point": -1.5,
-      "away_price": -118,
-      "novig_home_cover": 0.485
+      "home_point": 2.5,
+      "home_price": -114,
+      "away_point": -2.5,
+      "away_price": -106,
+      "novig_home_cover": 0.5087
      },
      "total": {
       "point": 226.5,
-      "over_price": -105,
-      "under_price": -115,
-      "novig_over": 0.4892
+      "over_price": -106,
+      "under_price": -114,
+      "novig_over": 0.4913
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": 109,
-      "away": -129,
-      "novig_home": 0.4593
+      "home": 118,
+      "away": -140,
+      "novig_home": 0.4402
      },
      "spread": {
       "home_point": 2.5,
-      "home_price": -116,
+      "home_price": -111,
       "away_point": -2.5,
-      "away_price": -104,
-      "novig_home_cover": 0.513
+      "away_price": -108,
+      "novig_home_cover": 0.5033
      },
      "total": {
       "point": 226.5,
@@ -2533,18 +2533,18 @@
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": 110,
-      "away": -130,
-      "novig_home": 0.4573
+      "home": 120,
+      "away": -140,
+      "novig_home": 0.438
      },
      "spread": {
-      "home_point": 1.5,
-      "home_price": -105,
-      "away_point": -1.5,
-      "away_price": -115,
-      "novig_home_cover": 0.4892
+      "home_point": 2.5,
+      "home_price": -110,
+      "away_point": -2.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5
      },
      "total": {
       "point": 226.5,
@@ -2555,84 +2555,84 @@
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
-      "home": 110,
-      "away": -126,
-      "novig_home": 0.4607
+      "home": 122,
+      "away": -138,
+      "novig_home": 0.4372
      },
      "spread": {
-      "home_point": 2.0,
-      "home_price": -108,
-      "away_point": -2.0,
-      "away_price": -104,
-      "novig_home_cover": 0.5046
+      "home_point": 2.5,
+      "home_price": -106,
+      "away_point": -2.5,
+      "away_price": -106,
+      "novig_home_cover": 0.5
      },
      "total": {
-      "point": 226.0,
-      "over_price": -104,
-      "under_price": -110,
-      "novig_over": 0.4932
+      "point": 226.5,
+      "over_price": -105,
+      "under_price": -109,
+      "novig_over": 0.4955
      }
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": 110,
-      "away": -135,
-      "novig_home": 0.4532
+      "home": 115,
+      "away": -140,
+      "novig_home": 0.4436
      },
      "spread": {
-      "home_point": 1.5,
-      "home_price": -102,
-      "away_point": -1.5,
-      "away_price": -118,
-      "novig_home_cover": 0.4826
+      "home_point": 2.5,
+      "home_price": -112,
+      "away_point": -2.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5077
      },
      "total": {
-      "point": 225.5,
-      "over_price": -110,
-      "under_price": -108,
-      "novig_over": 0.5022
+      "point": 226.5,
+      "over_price": -108,
+      "under_price": -110,
+      "novig_over": 0.4978
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": 110,
-      "away": -134,
-      "novig_home": 0.454
+      "home": 118,
+      "away": -143,
+      "novig_home": 0.438
      },
      "spread": {
-      "home_point": 1.5,
-      "home_price": -105,
-      "away_point": -1.5,
-      "away_price": -118,
-      "novig_home_cover": 0.4862
+      "home_point": 2.5,
+      "home_price": -114,
+      "away_point": -2.5,
+      "away_price": -108,
+      "novig_home_cover": 0.5064
      },
      "total": {
       "point": 226.5,
-      "over_price": -110,
-      "under_price": -112,
-      "novig_over": 0.4979
+      "over_price": -112,
+      "under_price": -110,
+      "novig_over": 0.5021
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
-      "home": 110,
-      "away": -130,
-      "novig_home": 0.4573
+      "home": 120,
+      "away": -140,
+      "novig_home": 0.438
      },
      "spread": {
-      "home_point": 2.0,
-      "home_price": -110,
-      "away_point": -2.0,
-      "away_price": -110,
-      "novig_home_cover": 0.5
+      "home_point": 2.5,
+      "home_price": -115,
+      "away_point": -2.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
       "point": 226.0,
@@ -2643,24 +2643,24 @@
     },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:24:28Z",
      "ml": {
-      "home": 114,
-      "away": -129,
-      "novig_home": 0.4534
+      "home": 122,
+      "away": -135,
+      "novig_home": 0.4395
      },
      "spread": {
       "home_point": 2.0,
-      "home_price": -105,
+      "home_price": 100,
       "away_point": -2.0,
-      "away_price": -107,
-      "novig_home_cover": 0.4977
+      "away_price": -111,
+      "novig_home_cover": 0.4873
      },
      "total": {
       "point": 226.0,
-      "over_price": -101,
-      "under_price": -114,
-      "novig_over": 0.4854
+      "over_price": -106,
+      "under_price": -106,
+      "novig_over": 0.5
      }
     }
    }
@@ -2672,119 +2672,107 @@
    "home": "PHX",
    "n_books": 8,
    "consensus": {
-    "spread_home": -2.5,
+    "spread_home": -1.5,
     "total": 225.0,
-    "novig_home_win": 0.55,
+    "novig_home_win": 0.53,
     "novig_home_cover": 0.5,
-    "novig_over": 0.5
+    "novig_over": 0.49
    },
    "pinnacle": {
     "spread": {
      "home_point": -2.0,
-     "home_price": -113,
+     "home_price": 100,
      "away_point": 2.0,
-     "away_price": 103,
-     "novig_home_cover": 0.5185
+     "away_price": -110,
+     "novig_home_cover": 0.4884
     },
     "total": {
      "point": 225.0,
-     "over_price": -105,
-     "under_price": -107,
-     "novig_over": 0.4977
+     "over_price": -106,
+     "under_price": -106,
+     "novig_over": 0.5
     },
     "ml": {
-     "home": -133,
-     "away": 120,
-     "novig_home": 0.5567
+     "home": -119,
+     "away": 107,
+     "novig_home": 0.5294
     }
    },
    "best": {
     "home_spread": {
-     "point": -2.5,
-     "price": -106,
-     "book": "betrivers"
+     "point": -1.5,
+     "price": -110,
+     "book": "espnbet"
     },
     "away_spread": {
      "point": 2.5,
-     "price": -106,
+     "price": -112,
      "book": "fanduel"
     },
     "over": {
      "point": 224.5,
-     "price": -109,
-     "book": "betrivers"
+     "price": -105,
+     "book": "fanduel"
     },
     "under": {
-     "point": 225.5,
-     "price": -114,
-     "book": "fanduel"
+     "point": 226.5,
+     "price": -136,
+     "book": "betrivers"
     },
     "home_ml": {
-     "price": -134,
-     "book": "fanduel"
+     "price": -124,
+     "book": "draftkings"
     },
     "away_ml": {
-     "price": 115,
-     "book": "betrivers"
+     "price": 112,
+     "book": "fanduel"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -134,
-      "away": 114,
-      "novig_home": 0.5507
+      "home": -132,
+      "away": 112,
+      "novig_home": 0.5467
      },
      "spread": {
       "home_point": -2.5,
-      "home_price": -114,
+      "home_price": -108,
       "away_point": 2.5,
-      "away_price": -106,
-      "novig_home_cover": 0.5087
+      "away_price": -112,
+      "novig_home_cover": 0.4957
      },
      "total": {
-      "point": 225.5,
-      "over_price": -106,
-      "under_price": -114,
-      "novig_over": 0.4913
+      "point": 224.5,
+      "over_price": -105,
+      "under_price": -115,
+      "novig_over": 0.4892
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
-     "ml": {
-      "home": -139,
-      "away": 115,
-      "novig_home": 0.5556
-     },
-     "spread": {
-      "home_point": -2.5,
-      "home_price": -106,
-      "away_point": 2.5,
-      "away_price": -117,
-      "novig_home_cover": 0.4883
-     },
+     "last_update": "2026-12-24T00:24:04Z",
      "total": {
-      "point": 224.5,
-      "over_price": -109,
-      "under_price": -113,
-      "novig_over": 0.4957
+      "point": 226.5,
+      "over_price": 110,
+      "under_price": -136,
+      "novig_over": 0.4525
      }
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": -135,
-      "away": 115,
-      "novig_home": 0.5526
+      "home": -125,
+      "away": 105,
+      "novig_home": 0.5325
      },
      "spread": {
-      "home_point": -2.5,
+      "home_point": -1.5,
       "home_price": -110,
-      "away_point": 2.5,
+      "away_point": 1.5,
       "away_price": -110,
       "novig_home_cover": 0.5
      },
@@ -2797,40 +2785,40 @@
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": -135,
-      "away": 114,
-      "novig_home": 0.5514
+      "home": -124,
+      "away": 105,
+      "novig_home": 0.5316
      },
      "spread": {
-      "home_point": -2.5,
-      "home_price": -109,
-      "away_point": 2.5,
-      "away_price": -111,
-      "novig_home_cover": 0.4978
+      "home_point": -1.5,
+      "home_price": -110,
+      "away_point": 1.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5
      },
      "total": {
-      "point": 224.5,
-      "over_price": -116,
-      "under_price": -105,
-      "novig_over": 0.5118
+      "point": 225.5,
+      "over_price": -105,
+      "under_price": -115,
+      "novig_over": 0.4892
      }
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
-      "home": -131,
-      "away": 115,
-      "novig_home": 0.5494
+      "home": -118,
+      "away": 102,
+      "novig_home": 0.5223
      },
      "spread": {
-      "home_point": -2.0,
-      "home_price": -109,
-      "away_point": 2.0,
-      "away_price": -103,
-      "novig_home_cover": 0.5069
+      "home_point": -1.5,
+      "home_price": -106,
+      "away_point": 1.5,
+      "away_price": -106,
+      "novig_home_cover": 0.5
      },
      "total": {
       "point": 225.0,
@@ -2841,62 +2829,62 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": -140,
-      "away": 115,
-      "novig_home": 0.5564
+      "home": -130,
+      "away": 105,
+      "novig_home": 0.5368
      },
      "spread": {
-      "home_point": -2.5,
-      "home_price": -110,
-      "away_point": 2.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
+      "home_point": -1.5,
+      "home_price": -112,
+      "away_point": 1.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5077
      },
      "total": {
       "point": 224.5,
-      "over_price": -112,
-      "under_price": -105,
-      "novig_over": 0.5077
+      "over_price": -110,
+      "under_price": -108,
+      "novig_over": 0.5022
      }
     },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:24:28Z",
      "ml": {
-      "home": -133,
-      "away": 120,
-      "novig_home": 0.5567
+      "home": -119,
+      "away": 107,
+      "novig_home": 0.5294
      },
      "spread": {
       "home_point": -2.0,
-      "home_price": -113,
+      "home_price": 100,
       "away_point": 2.0,
-      "away_price": 103,
-      "novig_home_cover": 0.5185
+      "away_price": -110,
+      "novig_home_cover": 0.4884
      },
      "total": {
       "point": 225.0,
-      "over_price": -105,
-      "under_price": -107,
-      "novig_over": 0.4977
+      "over_price": -106,
+      "under_price": -106,
+      "novig_over": 0.5
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
-      "home": -135,
-      "away": 115,
-      "novig_home": 0.5526
+      "home": -125,
+      "away": 105,
+      "novig_home": 0.5325
      },
      "spread": {
-      "home_point": -2.5,
-      "home_price": -110,
-      "away_point": 2.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
+      "home_point": -1.5,
+      "home_price": -115,
+      "away_point": 1.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
       "point": 225.0,
@@ -2914,77 +2902,209 @@
    "home": "SAC",
    "n_books": 8,
    "consensus": {
-    "spread_home": 7.5,
-    "total": 227.5,
-    "novig_home_win": 0.28,
-    "novig_home_cover": 0.5,
+    "spread_home": 7.25,
+    "total": 226.5,
+    "novig_home_win": 0.3,
+    "novig_home_cover": 0.51,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
-     "home_point": 7.5,
+     "home_point": 7.0,
      "home_price": 100,
-     "away_point": -7.5,
-     "away_price": -112,
-     "novig_home_cover": 0.4862
+     "away_point": -7.0,
+     "away_price": -110,
+     "novig_home_cover": 0.4884
     },
     "total": {
-     "point": 227.5,
-     "over_price": -108,
-     "under_price": -104,
-     "novig_over": 0.5046
+     "point": 226.5,
+     "over_price": -105,
+     "under_price": -107,
+     "novig_over": 0.4977
     },
     "ml": {
-     "home": 246,
-     "away": -284,
-     "novig_home": 0.281
+     "home": 236,
+     "away": -272,
+     "novig_home": 0.2893
     }
    },
    "best": {
     "home_spread": {
      "point": 7.5,
-     "price": -105,
+     "price": -116,
      "book": "draftkings"
     },
     "away_spread": {
-     "point": -7.5,
-     "price": -104,
-     "book": "fanduel"
+     "point": -6.5,
+     "price": -115,
+     "book": "espnbet"
     },
     "over": {
      "point": 226.5,
-     "price": -110,
-     "book": "fanduel"
+     "price": -112,
+     "book": "betmgm"
     },
     "under": {
      "point": 227.5,
-     "price": -108,
-     "book": "draftkings"
+     "price": -113,
+     "book": "betrivers"
     },
     "home_ml": {
-     "price": 242,
+     "price": 221,
      "book": "draftkings"
     },
     "away_ml": {
-     "price": -290,
-     "book": "espnbet"
+     "price": -260,
+     "book": "fanduel"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": 240,
-      "away": -295,
-      "novig_home": 0.2825
+      "home": 215,
+      "away": -260,
+      "novig_home": 0.3053
+     },
+     "spread": {
+      "home_point": 7.5,
+      "home_price": -120,
+      "away_point": -7.5,
+      "away_price": -102,
+      "novig_home_cover": 0.5193
+     },
+     "total": {
+      "point": 227.5,
+      "over_price": -105,
+      "under_price": -115,
+      "novig_over": 0.4892
+     }
+    },
+    "draftkings": {
+     "title": "DraftKings",
+     "last_update": "2026-12-24T00:24:26Z",
+     "ml": {
+      "home": 221,
+      "away": -270,
+      "novig_home": 0.2992
+     },
+     "spread": {
+      "home_point": 7.5,
+      "home_price": -116,
+      "away_point": -7.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5118
+     },
+     "total": {
+      "point": 226.5,
+      "over_price": -115,
+      "under_price": -105,
+      "novig_over": 0.5108
+     }
+    },
+    "betrivers": {
+     "title": "BetRivers",
+     "last_update": "2026-12-24T00:24:04Z",
+     "ml": {
+      "home": 215,
+      "away": -275,
+      "novig_home": 0.3021
+     },
+     "spread": {
+      "home_point": 6.5,
+      "home_price": -106,
+      "away_point": -6.5,
+      "away_price": -117,
+      "novig_home_cover": 0.4883
+     },
+     "total": {
+      "point": 227.5,
+      "over_price": -110,
+      "under_price": -113,
+      "novig_over": 0.4968
+     }
+    },
+    "lowvig": {
+     "title": "LowVig.ag",
+     "last_update": "2026-12-24T00:24:27Z",
+     "ml": {
+      "home": 222,
+      "away": -263,
+      "novig_home": 0.3
+     },
+     "spread": {
+      "home_point": 7.0,
+      "home_price": -106,
+      "away_point": -7.0,
+      "away_price": -106,
+      "novig_home_cover": 0.5
+     },
+     "total": {
+      "point": 227.0,
+      "over_price": -107,
+      "under_price": -107,
+      "novig_over": 0.5
+     }
+    },
+    "betmgm": {
+     "title": "BetMGM",
+     "last_update": "2026-12-24T00:24:35Z",
+     "ml": {
+      "home": 220,
+      "away": -275,
+      "novig_home": 0.2988
      },
      "spread": {
       "home_point": 7.5,
       "home_price": -118,
       "away_point": -7.5,
-      "away_price": -104,
-      "novig_home_cover": 0.515
+      "away_price": -102,
+      "novig_home_cover": 0.5174
+     },
+     "total": {
+      "point": 226.5,
+      "over_price": -112,
+      "under_price": -105,
+      "novig_over": 0.5077
+     }
+    },
+    "espnbet": {
+     "title": "theScore Bet",
+     "last_update": "2026-12-24T00:24:14Z",
+     "ml": {
+      "home": 220,
+      "away": -270,
+      "novig_home": 0.2998
+     },
+     "spread": {
+      "home_point": 6.5,
+      "home_price": -105,
+      "away_point": -6.5,
+      "away_price": -115,
+      "novig_home_cover": 0.4892
+     },
+     "total": {
+      "point": 226.5,
+      "over_price": -115,
+      "under_price": -105,
+      "novig_over": 0.5108
+     }
+    },
+    "bovada": {
+     "title": "Bovada",
+     "last_update": "2026-12-24T00:24:40Z",
+     "ml": {
+      "home": 230,
+      "away": -280,
+      "novig_home": 0.2914
+     },
+     "spread": {
+      "home_point": 7.5,
+      "home_price": -115,
+      "away_point": -7.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
       "point": 226.5,
@@ -2993,158 +3113,26 @@
       "novig_over": 0.5
      }
     },
-    "draftkings": {
-     "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
-     "ml": {
-      "home": 242,
-      "away": -297,
-      "novig_home": 0.281
-     },
-     "spread": {
-      "home_point": 7.5,
-      "home_price": -105,
-      "away_point": -7.5,
-      "away_price": -115,
-      "novig_home_cover": 0.4892
-     },
-     "total": {
-      "point": 227.5,
-      "over_price": -112,
-      "under_price": -108,
-      "novig_over": 0.5043
-     }
-    },
-    "betrivers": {
-     "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
-     "ml": {
-      "home": 235,
-      "away": -295,
-      "novig_home": 0.2856
-     },
-     "spread": {
-      "home_point": 7.5,
-      "home_price": -108,
-      "away_point": -7.5,
-      "away_price": -114,
-      "novig_home_cover": 0.4936
-     },
-     "total": {
-      "point": 227.5,
-      "over_price": -109,
-      "under_price": -113,
-      "novig_over": 0.4957
-     }
-    },
-    "lowvig": {
-     "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
-     "ml": {
-      "home": 241,
-      "away": -287,
-      "novig_home": 0.2834
-     },
-     "spread": {
-      "home_point": 7.5,
-      "home_price": -103,
-      "away_point": -7.5,
-      "away_price": -109,
-      "novig_home_cover": 0.4931
-     },
-     "total": {
-      "point": 228.0,
-      "over_price": -107,
-      "under_price": -107,
-      "novig_over": 0.5
-     }
-    },
-    "betmgm": {
-     "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
-     "ml": {
-      "home": 240,
-      "away": -295,
-      "novig_home": 0.2825
-     },
-     "spread": {
-      "home_point": 7.5,
-      "home_price": -108,
-      "away_point": -7.5,
-      "away_price": -110,
-      "novig_home_cover": 0.4978
-     },
-     "total": {
-      "point": 227.5,
-      "over_price": -108,
-      "under_price": -110,
-      "novig_over": 0.4978
-     }
-    },
-    "espnbet": {
-     "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
-     "ml": {
-      "home": 240,
-      "away": -290,
-      "novig_home": 0.2834
-     },
-     "spread": {
-      "home_point": 7.5,
-      "home_price": -110,
-      "away_point": -7.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
-     },
-     "total": {
-      "point": 227.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
-     }
-    },
-    "bovada": {
-     "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
-     "ml": {
-      "home": 240,
-      "away": -290,
-      "novig_home": 0.2834
-     },
-     "spread": {
-      "home_point": 8.0,
-      "home_price": -115,
-      "away_point": -8.0,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
-     },
-     "total": {
-      "point": 227.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
-     }
-    },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:24:28Z",
      "ml": {
-      "home": 246,
-      "away": -284,
-      "novig_home": 0.281
+      "home": 236,
+      "away": -272,
+      "novig_home": 0.2893
      },
      "spread": {
-      "home_point": 7.5,
+      "home_point": 7.0,
       "home_price": 100,
-      "away_point": -7.5,
-      "away_price": -112,
-      "novig_home_cover": 0.4862
+      "away_point": -7.0,
+      "away_price": -110,
+      "novig_home_cover": 0.4884
      },
      "total": {
-      "point": 227.5,
-      "over_price": -108,
-      "under_price": -104,
-      "novig_over": 0.5046
+      "point": 226.5,
+      "over_price": -105,
+      "under_price": -107,
+      "novig_over": 0.4977
      }
     }
    }
@@ -3157,54 +3145,54 @@
    "n_books": 8,
    "consensus": {
     "spread_home": -3.5,
-    "total": 234.5,
-    "novig_home_win": 0.6,
+    "total": 233.5,
+    "novig_home_win": 0.59,
     "novig_home_cover": 0.5,
     "novig_over": 0.5
    },
    "pinnacle": {
     "spread": {
-     "home_point": -4.0,
-     "home_price": 100,
-     "away_point": 4.0,
-     "away_price": -110,
-     "novig_home_cover": 0.4884
+     "home_point": -3.5,
+     "home_price": -105,
+     "away_point": 3.5,
+     "away_price": -105,
+     "novig_home_cover": 0.5
     },
     "total": {
-     "point": 234.5,
-     "over_price": -103,
-     "under_price": -110,
-     "novig_over": 0.492
+     "point": 233.0,
+     "over_price": -107,
+     "under_price": -105,
+     "novig_over": 0.5023
     },
     "ml": {
-     "home": -160,
-     "away": 143,
-     "novig_home": 0.5993
+     "home": -156,
+     "away": 140,
+     "novig_home": 0.5939
     }
    },
    "best": {
     "home_spread": {
-     "point": -3.5,
-     "price": -109,
+     "point": -2.5,
+     "price": -112,
      "book": "betrivers"
     },
     "away_spread": {
      "point": 3.5,
-     "price": -108,
-     "book": "fanduel"
+     "price": -109,
+     "book": "draftkings"
     },
     "over": {
      "point": 233.5,
-     "price": -114,
-     "book": "fanduel"
+     "price": -107,
+     "book": "betrivers"
     },
     "under": {
-     "point": 234.5,
-     "price": -110,
-     "book": "espnbet"
+     "point": 233.5,
+     "price": -108,
+     "book": "fanduel"
     },
     "home_ml": {
-     "price": -162,
+     "price": -148,
      "book": "betrivers"
     },
     "away_ml": {
@@ -3215,29 +3203,29 @@
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -164,
-      "away": 138,
-      "novig_home": 0.5965
+      "home": -158,
+      "away": 134,
+      "novig_home": 0.589
      },
      "spread": {
       "home_point": -3.5,
-      "home_price": -112,
+      "home_price": -106,
       "away_point": 3.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5043
+      "away_price": -114,
+      "novig_home_cover": 0.4913
      },
      "total": {
       "point": 233.5,
-      "over_price": -114,
-      "under_price": -106,
-      "novig_over": 0.5087
+      "over_price": -112,
+      "under_price": -108,
+      "novig_over": 0.5043
      }
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
       "home": -165,
       "away": 140,
@@ -3251,7 +3239,7 @@
       "novig_home_cover": 0.5
      },
      "total": {
-      "point": 234.5,
+      "point": 233.5,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -3259,29 +3247,29 @@
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": -162,
-      "away": 133,
-      "novig_home": 0.5903
+      "home": -148,
+      "away": 120,
+      "novig_home": 0.5676
      },
      "spread": {
-      "home_point": -3.5,
-      "home_price": -109,
-      "away_point": 3.5,
-      "away_price": -113,
-      "novig_home_cover": 0.4957
+      "home_point": -2.5,
+      "home_price": -112,
+      "away_point": 2.5,
+      "away_price": -110,
+      "novig_home_cover": 0.5021
      },
      "total": {
-      "point": 234.5,
-      "over_price": -110,
-      "under_price": -112,
-      "novig_over": 0.4979
+      "point": 233.5,
+      "over_price": -107,
+      "under_price": -115,
+      "novig_over": 0.4915
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
       "home": -166,
       "away": 139,
@@ -3295,29 +3283,29 @@
       "novig_home_cover": 0.5022
      },
      "total": {
-      "point": 234.5,
-      "over_price": -108,
-      "under_price": -112,
-      "novig_over": 0.4957
+      "point": 233.5,
+      "over_price": -110,
+      "under_price": -110,
+      "novig_over": 0.5
      }
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
-      "home": -155,
-      "away": 136,
-      "novig_home": 0.5892
+      "home": -151,
+      "away": 133,
+      "novig_home": 0.5836
      },
      "spread": {
       "home_point": -3.5,
-      "home_price": -106,
+      "home_price": -103,
       "away_point": 3.5,
-      "away_price": -106,
-      "novig_home_cover": 0.5
+      "away_price": -109,
+      "novig_home_cover": 0.4931
      },
      "total": {
-      "point": 234.5,
+      "point": 233.5,
       "over_price": -107,
       "under_price": -107,
       "novig_over": 0.5
@@ -3325,65 +3313,65 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": -165,
-      "away": 138,
-      "novig_home": 0.5971
+      "home": -160,
+      "away": 130,
+      "novig_home": 0.586
+     },
+     "spread": {
+      "home_point": -3.5,
+      "home_price": -108,
+      "away_point": 3.5,
+      "away_price": -110,
+      "novig_home_cover": 0.4978
+     },
+     "total": {
+      "point": 233.5,
+      "over_price": -108,
+      "under_price": -110,
+      "novig_over": 0.4978
+     }
+    },
+    "pinnacle": {
+     "title": "Pinnacle",
+     "last_update": "2026-12-24T00:24:28Z",
+     "ml": {
+      "home": -156,
+      "away": 140,
+      "novig_home": 0.5939
+     },
+     "spread": {
+      "home_point": -3.5,
+      "home_price": -105,
+      "away_point": 3.5,
+      "away_price": -105,
+      "novig_home_cover": 0.5
+     },
+     "total": {
+      "point": 233.0,
+      "over_price": -107,
+      "under_price": -105,
+      "novig_over": 0.5023
+     }
+    },
+    "bovada": {
+     "title": "Bovada",
+     "last_update": "2026-12-24T00:24:40Z",
+     "ml": {
+      "home": -160,
+      "away": 135,
+      "novig_home": 0.5912
      },
      "spread": {
       "home_point": -3.5,
       "home_price": -110,
       "away_point": 3.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5022
-     },
-     "total": {
-      "point": 234.5,
-      "over_price": -108,
-      "under_price": -112,
-      "novig_over": 0.4957
-     }
-    },
-    "pinnacle": {
-     "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
-     "ml": {
-      "home": -160,
-      "away": 143,
-      "novig_home": 0.5993
-     },
-     "spread": {
-      "home_point": -4.0,
-      "home_price": 100,
-      "away_point": 4.0,
       "away_price": -110,
-      "novig_home_cover": 0.4884
+      "novig_home_cover": 0.5
      },
      "total": {
-      "point": 234.5,
-      "over_price": -103,
-      "under_price": -110,
-      "novig_over": 0.492
-     }
-    },
-    "bovada": {
-     "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
-     "ml": {
-      "home": -165,
-      "away": 140,
-      "novig_home": 0.5991
-     },
-     "spread": {
-      "home_point": -3.5,
-      "home_price": -115,
-      "away_point": 3.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
-     },
-     "total": {
-      "point": 234.0,
+      "point": 233.0,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -3399,76 +3387,76 @@
    "n_books": 8,
    "consensus": {
     "spread_home": 4.5,
-    "total": 229.25,
-    "novig_home_win": 0.39,
-    "novig_home_cover": 0.5,
-    "novig_over": 0.5
+    "total": 228.5,
+    "novig_home_win": 0.38,
+    "novig_home_cover": 0.49,
+    "novig_over": 0.51
    },
    "pinnacle": {
     "spread": {
      "home_point": 4.5,
-     "home_price": -110,
+     "home_price": -103,
      "away_point": -4.5,
-     "away_price": -102,
-     "novig_home_cover": 0.5092
+     "away_price": -109,
+     "novig_home_cover": 0.4931
     },
     "total": {
-     "point": 229.0,
-     "over_price": -113,
-     "under_price": -102,
-     "novig_over": 0.5123
+     "point": 228.5,
+     "over_price": -110,
+     "under_price": -104,
+     "novig_over": 0.5068
     },
     "ml": {
-     "home": 147,
-     "away": -168,
-     "novig_home": 0.3924
+     "home": 158,
+     "away": -180,
+     "novig_home": 0.3761
     }
    },
    "best": {
     "home_spread": {
      "point": 4.5,
-     "price": -104,
-     "book": "fanduel"
+     "price": -105,
+     "book": "betmgm"
     },
     "away_spread": {
      "point": -4.5,
-     "price": -108,
-     "book": "draftkings"
+     "price": -112,
+     "book": "betmgm"
     },
     "over": {
      "point": 228.5,
-     "price": -110,
+     "price": -112,
      "book": "betrivers"
     },
     "under": {
-     "point": 229.5,
-     "price": -108,
+     "point": 228.5,
+     "price": -105,
      "book": "betmgm"
     },
     "home_ml": {
-     "price": 150,
+     "price": 158,
      "book": "fanduel"
     },
     "away_ml": {
-     "price": -174,
+     "price": -180,
      "book": "draftkings"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": 150,
-      "away": -178,
-      "novig_home": 0.3845
+      "home": 158,
+      "away": -188,
+      "novig_home": 0.3726
      },
      "spread": {
       "home_point": 4.5,
-      "home_price": -104,
+      "home_price": -106,
       "away_point": -4.5,
-      "away_price": -118,
-      "novig_home_cover": 0.485
+      "away_price": -114,
+      "novig_home_cover": 0.4913
      },
      "total": {
       "point": 228.5,
@@ -3479,131 +3467,131 @@
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
-      "home": 146,
-      "away": -174,
-      "novig_home": 0.3903
+      "home": 151,
+      "away": -180,
+      "novig_home": 0.3826
      },
      "spread": {
       "home_point": 4.5,
-      "home_price": -112,
+      "home_price": -106,
       "away_point": -4.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5043
+      "away_price": -114,
+      "novig_home_cover": 0.4913
      },
      "total": {
-      "point": 229.5,
-      "over_price": -108,
-      "under_price": -112,
-      "novig_over": 0.4957
+      "point": 228.5,
+      "over_price": -114,
+      "under_price": -106,
+      "novig_over": 0.5087
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
-      "home": 148,
-      "away": -182,
-      "novig_home": 0.3845
+      "home": 150,
+      "away": -186,
+      "novig_home": 0.3808
      },
      "spread": {
       "home_point": 4.5,
-      "home_price": -110,
+      "home_price": -109,
       "away_point": -4.5,
-      "away_price": -112,
-      "novig_home_cover": 0.4979
+      "away_price": -113,
+      "novig_home_cover": 0.4957
      },
      "total": {
       "point": 228.5,
-      "over_price": -110,
-      "under_price": -112,
-      "novig_over": 0.4979
+      "over_price": -112,
+      "under_price": -110,
+      "novig_over": 0.5021
      }
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "ml": {
-      "home": 148,
-      "away": -167,
-      "novig_home": 0.392
+      "home": 154,
+      "away": -175,
+      "novig_home": 0.3822
      },
      "spread": {
       "home_point": 4.5,
-      "home_price": -108,
+      "home_price": -101,
       "away_point": -4.5,
-      "away_price": -104,
-      "novig_home_cover": 0.5046
+      "away_price": -111,
+      "novig_home_cover": 0.4885
      },
      "total": {
       "point": 229.0,
-      "over_price": -113,
-      "under_price": -102,
-      "novig_over": 0.5123
+      "over_price": -107,
+      "under_price": -107,
+      "novig_over": 0.5
      }
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": 145,
-      "away": -175,
-      "novig_home": 0.3908
+      "home": 150,
+      "away": -185,
+      "novig_home": 0.3813
      },
      "spread": {
       "home_point": 4.5,
-      "home_price": -110,
+      "home_price": -105,
       "away_point": -4.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5022
+      "away_price": -112,
+      "novig_home_cover": 0.4923
      },
      "total": {
-      "point": 229.5,
-      "over_price": -110,
-      "under_price": -108,
-      "novig_over": 0.5022
+      "point": 228.5,
+      "over_price": -112,
+      "under_price": -105,
+      "novig_over": 0.5077
      }
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": 150,
-      "away": -175,
-      "novig_home": 0.386
+      "home": 155,
+      "away": -185,
+      "novig_home": 0.3766
      },
      "spread": {
       "home_point": 4.5,
-      "home_price": -110,
+      "home_price": -105,
       "away_point": -4.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
+      "away_price": -115,
+      "novig_home_cover": 0.4892
      },
      "total": {
-      "point": 229.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "point": 228.5,
+      "over_price": -115,
+      "under_price": -105,
+      "novig_over": 0.5108
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
-      "home": 145,
-      "away": -170,
-      "novig_home": 0.3933
+      "home": 155,
+      "away": -180,
+      "novig_home": 0.3789
      },
      "spread": {
       "home_point": 4.5,
-      "home_price": -115,
+      "home_price": -105,
       "away_point": -4.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
+      "away_price": -115,
+      "novig_home_cover": 0.4892
      },
      "total": {
-      "point": 229.5,
+      "point": 229.0,
       "over_price": -110,
       "under_price": -110,
       "novig_over": 0.5
@@ -3611,24 +3599,24 @@
     },
     "pinnacle": {
      "title": "Pinnacle",
-     "last_update": "2026-12-23T19:01:18Z",
+     "last_update": "2026-12-24T00:24:28Z",
      "ml": {
-      "home": 147,
-      "away": -168,
-      "novig_home": 0.3924
+      "home": 158,
+      "away": -180,
+      "novig_home": 0.3761
      },
      "spread": {
       "home_point": 4.5,
-      "home_price": -110,
+      "home_price": -103,
       "away_point": -4.5,
-      "away_price": -102,
-      "novig_home_cover": 0.5092
+      "away_price": -109,
+      "novig_home_cover": 0.4931
      },
      "total": {
-      "point": 229.0,
-      "over_price": -113,
-      "under_price": -102,
-      "novig_over": 0.5123
+      "point": 228.5,
+      "over_price": -110,
+      "under_price": -104,
+      "novig_over": 0.5068
      }
     }
    }
@@ -3650,59 +3638,59 @@
    "best": {
     "home_spread": {
      "point": 3.5,
-     "price": -108,
-     "book": "betmgm"
+     "price": -105,
+     "book": "espnbet"
     },
     "away_spread": {
      "point": -3.5,
-     "price": -109,
-     "book": "draftkings"
+     "price": -105,
+     "book": "fanduel"
     },
     "over": {
      "point": 214.5,
-     "price": -110,
+     "price": -115,
      "book": "fanduel"
     },
     "under": {
-     "point": 216.5,
-     "price": -117,
-     "book": "betrivers"
+     "point": 215.5,
+     "price": -112,
+     "book": "betmgm"
     },
     "home_ml": {
      "price": 143,
      "book": "betrivers"
     },
     "away_ml": {
-     "price": -155,
-     "book": "espnbet"
+     "price": -156,
+     "book": "fanduel"
     }
    },
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": 142,
-      "away": -168,
-      "novig_home": 0.3973
+      "home": 132,
+      "away": -156,
+      "novig_home": 0.4143
      },
      "spread": {
       "home_point": 3.5,
-      "home_price": -110,
+      "home_price": -115,
       "away_point": -3.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
       "point": 214.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "over_price": -115,
+      "under_price": -105,
+      "novig_over": 0.5108
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
       "home": 143,
       "away": -175,
@@ -3716,15 +3704,15 @@
       "novig_home_cover": 0.499
      },
      "total": {
-      "point": 216.5,
-      "over_price": -113,
-      "under_price": -117,
-      "novig_over": 0.496
+      "point": 214.5,
+      "over_price": -117,
+      "under_price": -113,
+      "novig_over": 0.504
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
       "home": 133,
       "away": -158,
@@ -3734,41 +3722,41 @@
       "home_point": 3.5,
       "home_price": -110,
       "away_point": -3.5,
-      "away_price": -109,
-      "novig_home_cover": 0.5011
+      "away_price": -110,
+      "novig_home_cover": 0.5
      },
      "total": {
       "point": 214.5,
       "over_price": -115,
-      "under_price": -106,
-      "novig_over": 0.5097
+      "under_price": -105,
+      "novig_over": 0.5108
      }
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": 138,
-      "away": -165,
-      "novig_home": 0.4029
+      "home": 135,
+      "away": -160,
+      "novig_home": 0.4088
      },
      "spread": {
       "home_point": 3.5,
-      "home_price": -108,
+      "home_price": -110,
       "away_point": -3.5,
-      "away_price": -110,
-      "novig_home_cover": 0.4978
+      "away_price": -108,
+      "novig_home_cover": 0.5022
      },
      "total": {
-      "point": 214.5,
-      "over_price": -110,
-      "under_price": -108,
-      "novig_over": 0.5022
+      "point": 215.5,
+      "over_price": -105,
+      "under_price": -112,
+      "novig_over": 0.4923
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
       "home": 135,
       "away": -160,
@@ -3790,18 +3778,18 @@
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": 135,
-      "away": -155,
-      "novig_home": 0.4118
+      "home": 140,
+      "away": -165,
+      "novig_home": 0.4009
      },
      "spread": {
       "home_point": 3.5,
-      "home_price": -110,
+      "home_price": -105,
       "away_point": -3.5,
-      "away_price": -110,
-      "novig_home_cover": 0.5
+      "away_price": -115,
+      "novig_home_cover": 0.4892
      },
      "total": {
       "point": 215.5,
@@ -3812,13 +3800,13 @@
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "spread": {
-      "home_point": 4.0,
-      "home_price": -106,
-      "away_point": -4.0,
-      "away_price": -106,
-      "novig_home_cover": 0.5
+      "home_point": 3.5,
+      "home_price": -101,
+      "away_point": -3.5,
+      "away_price": -111,
+      "novig_home_cover": 0.4885
      },
      "total": {
       "point": 214.5,
@@ -3846,13 +3834,13 @@
    "best": {
     "home_spread": {
      "point": -6.5,
-     "price": -108,
-     "book": "betmgm"
+     "price": -110,
+     "book": "fanduel"
     },
     "away_spread": {
      "point": 6.5,
      "price": -108,
-     "book": "betrivers"
+     "book": "draftkings"
     },
     "over": {
      "point": 226.5,
@@ -3861,11 +3849,11 @@
     },
     "under": {
      "point": 228.5,
-     "price": -112,
+     "price": -110,
      "book": "betrivers"
     },
     "home_ml": {
-     "price": -220,
+     "price": -225,
      "book": "fanduel"
     },
     "away_ml": {
@@ -3876,11 +3864,11 @@
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -220,
+      "home": -225,
       "away": 188,
-      "novig_home": 0.6644
+      "novig_home": 0.666
      },
      "spread": {
       "home_point": -6.5,
@@ -3891,14 +3879,14 @@
      },
      "total": {
       "point": 227.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "over_price": -112,
+      "under_price": -108,
+      "novig_over": 0.5043
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
       "home": -245,
       "away": 195,
@@ -3908,19 +3896,19 @@
       "home_point": -6.5,
       "home_price": -114,
       "away_point": 6.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5064
+      "away_price": -109,
+      "novig_home_cover": 0.5053
      },
      "total": {
       "point": 228.5,
-      "over_price": -120,
-      "under_price": -112,
-      "novig_over": 0.508
+      "over_price": -113,
+      "under_price": -110,
+      "novig_over": 0.5032
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
       "home": -231,
       "away": 191,
@@ -3942,29 +3930,29 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": -225,
-      "away": 188,
-      "novig_home": 0.666
+      "home": -235,
+      "away": 190,
+      "novig_home": 0.6704
      },
      "spread": {
       "home_point": -6.5,
-      "home_price": -108,
+      "home_price": -110,
       "away_point": 6.5,
-      "away_price": -110,
-      "novig_home_cover": 0.4978
+      "away_price": -108,
+      "novig_home_cover": 0.5022
      },
      "total": {
       "point": 227.5,
-      "over_price": -108,
-      "under_price": -110,
-      "novig_over": 0.4978
+      "over_price": -110,
+      "under_price": -108,
+      "novig_over": 0.5022
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
       "home": -245,
       "away": 205,
@@ -3986,7 +3974,7 @@
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
       "home": -225,
       "away": 190,
@@ -4008,7 +3996,7 @@
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "spread": {
       "home_point": -6.5,
       "home_price": -106,
@@ -4034,7 +4022,7 @@
    "consensus": {
     "spread_home": -7.5,
     "total": 227.5,
-    "novig_home_win": 0.72,
+    "novig_home_win": 0.71,
     "novig_home_cover": 0.5,
     "novig_over": 0.5
    },
@@ -4043,12 +4031,12 @@
     "home_spread": {
      "point": -7.5,
      "price": -108,
-     "book": "betmgm"
+     "book": "fanduel"
     },
     "away_spread": {
      "point": 7.5,
-     "price": -105,
-     "book": "espnbet"
+     "price": -107,
+     "book": "draftkings"
     },
     "over": {
      "point": 226.5,
@@ -4057,11 +4045,11 @@
     },
     "under": {
      "point": 227.5,
-     "price": -110,
+     "price": -108,
      "book": "fanduel"
     },
     "home_ml": {
-     "price": -280,
+     "price": -270,
      "book": "fanduel"
     },
     "away_ml": {
@@ -4072,29 +4060,29 @@
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -280,
-      "away": 230,
-      "novig_home": 0.7086
+      "home": -270,
+      "away": 220,
+      "novig_home": 0.7002
      },
      "spread": {
       "home_point": -7.5,
-      "home_price": -112,
+      "home_price": -108,
       "away_point": 7.5,
-      "away_price": -108,
-      "novig_home_cover": 0.5043
+      "away_price": -112,
+      "novig_home_cover": 0.4957
      },
      "total": {
       "point": 227.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "over_price": -112,
+      "under_price": -108,
+      "novig_over": 0.5043
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
       "home": -305,
       "away": 235,
@@ -4116,7 +4104,7 @@
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
       "home": -305,
       "away": 248,
@@ -4138,7 +4126,7 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
       "home": -285,
       "away": 230,
@@ -4153,14 +4141,14 @@
      },
      "total": {
       "point": 227.5,
-      "over_price": -105,
-      "under_price": -112,
-      "novig_over": 0.4923
+      "over_price": -108,
+      "under_price": -110,
+      "novig_over": 0.4978
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
       "home": -340,
       "away": 270,
@@ -4182,18 +4170,18 @@
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
-      "home": -290,
-      "away": 240,
-      "novig_home": 0.7166
+      "home": -280,
+      "away": 230,
+      "novig_home": 0.7086
      },
      "spread": {
       "home_point": -7.5,
-      "home_price": -115,
+      "home_price": -110,
       "away_point": 7.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
+      "away_price": -110,
+      "novig_home_cover": 0.5
      },
      "total": {
       "point": 227.5,
@@ -4204,7 +4192,7 @@
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "spread": {
       "home_point": -7.5,
       "home_price": -101,
@@ -4238,7 +4226,7 @@
    "best": {
     "home_spread": {
      "point": -3.5,
-     "price": -114,
+     "price": -115,
      "book": "draftkings"
     },
     "away_spread": {
@@ -4248,12 +4236,12 @@
     },
     "over": {
      "point": 225.5,
-     "price": -110,
+     "price": -112,
      "book": "betrivers"
     },
     "under": {
      "point": 226.5,
-     "price": -110,
+     "price": -109,
      "book": "draftkings"
     },
     "home_ml": {
@@ -4268,11 +4256,11 @@
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -164,
-      "away": 138,
-      "novig_home": 0.5965
+      "home": -168,
+      "away": 142,
+      "novig_home": 0.6027
      },
      "spread": {
       "home_point": -4.5,
@@ -4283,14 +4271,14 @@
      },
      "total": {
       "point": 225.5,
-      "over_price": -112,
-      "under_price": -108,
-      "novig_over": 0.5043
+      "over_price": -115,
+      "under_price": -105,
+      "novig_over": 0.5108
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
       "home": -177,
       "away": 143,
@@ -4298,21 +4286,21 @@
      },
      "spread": {
       "home_point": -4.5,
-      "home_price": -110,
+      "home_price": -109,
       "away_point": 4.5,
-      "away_price": -120,
-      "novig_home_cover": 0.4899
+      "away_price": -121,
+      "novig_home_cover": 0.4878
      },
      "total": {
       "point": 225.5,
-      "over_price": -110,
-      "under_price": -113,
-      "novig_over": 0.4968
+      "over_price": -112,
+      "under_price": -112,
+      "novig_over": 0.5
      }
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
       "home": -163,
       "away": 137,
@@ -4320,25 +4308,25 @@
      },
      "spread": {
       "home_point": -3.5,
-      "home_price": -114,
+      "home_price": -115,
       "away_point": 3.5,
-      "away_price": -106,
-      "novig_home_cover": 0.5087
+      "away_price": -105,
+      "novig_home_cover": 0.5108
      },
      "total": {
       "point": 226.5,
-      "over_price": -110,
-      "under_price": -110,
-      "novig_over": 0.5
+      "over_price": -111,
+      "under_price": -109,
+      "novig_over": 0.5022
      }
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
       "home": -165,
-      "away": 140,
-      "novig_home": 0.5991
+      "away": 138,
+      "novig_home": 0.5971
      },
      "spread": {
       "home_point": -4.5,
@@ -4349,14 +4337,14 @@
      },
      "total": {
       "point": 226.5,
-      "over_price": -105,
-      "under_price": -112,
-      "novig_over": 0.4923
+      "over_price": -108,
+      "under_price": -110,
+      "novig_over": 0.4978
      }
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
       "home": -165,
       "away": 140,
@@ -4378,7 +4366,7 @@
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
       "home": -165,
       "away": 140,
@@ -4386,10 +4374,10 @@
      },
      "spread": {
       "home_point": -3.5,
-      "home_price": -115,
+      "home_price": -120,
       "away_point": 3.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
+      "away_price": 100,
+      "novig_home_cover": 0.5217
      },
      "total": {
       "point": 226.5,
@@ -4400,7 +4388,7 @@
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "spread": {
       "home_point": -4.5,
       "home_price": -111,
@@ -4426,16 +4414,16 @@
    "consensus": {
     "spread_home": 1.5,
     "total": 235.5,
-    "novig_home_win": 0.49,
-    "novig_home_cover": 0.51,
+    "novig_home_win": 0.48,
+    "novig_home_cover": 0.5,
     "novig_over": 0.5
    },
    "pinnacle": null,
    "best": {
     "home_spread": {
      "point": 1.5,
-     "price": -110,
-     "book": "espnbet"
+     "price": -108,
+     "book": "fanduel"
     },
     "away_spread": {
      "point": 0.5,
@@ -4449,8 +4437,8 @@
     },
     "under": {
      "point": 235.5,
-     "price": -108,
-     "book": "fanduel"
+     "price": -110,
+     "book": "betmgm"
     },
     "home_ml": {
      "price": 105,
@@ -4464,29 +4452,29 @@
    "books": {
     "fanduel": {
      "title": "FanDuel",
-     "last_update": "2026-12-23T19:01:12Z",
+     "last_update": "2026-12-24T00:24:19Z",
      "ml": {
-      "home": -102,
-      "away": -116,
-      "novig_home": 0.4846
+      "home": 104,
+      "away": -122,
+      "novig_home": 0.4715
      },
      "spread": {
       "home_point": 1.5,
-      "home_price": -114,
+      "home_price": -108,
       "away_point": -1.5,
-      "away_price": -106,
-      "novig_home_cover": 0.5087
+      "away_price": -112,
+      "novig_home_cover": 0.4957
      },
      "total": {
       "point": 235.5,
-      "over_price": -112,
-      "under_price": -108,
-      "novig_over": 0.5043
+      "over_price": -108,
+      "under_price": -112,
+      "novig_over": 0.4957
      }
     },
     "betrivers": {
      "title": "BetRivers",
-     "last_update": "2026-12-23T19:00:31Z",
+     "last_update": "2026-12-24T00:24:04Z",
      "ml": {
       "home": -106,
       "away": -115,
@@ -4508,7 +4496,7 @@
     },
     "draftkings": {
      "title": "DraftKings",
-     "last_update": "2026-12-23T19:00:25Z",
+     "last_update": "2026-12-24T00:24:26Z",
      "ml": {
       "home": -103,
       "away": -115,
@@ -4530,18 +4518,18 @@
     },
     "betmgm": {
      "title": "BetMGM",
-     "last_update": "2026-12-23T19:00:39Z",
+     "last_update": "2026-12-24T00:24:35Z",
      "ml": {
-      "home": -102,
-      "away": -118,
-      "novig_home": 0.4826
+      "home": 100,
+      "away": -120,
+      "novig_home": 0.4783
      },
      "spread": {
       "home_point": 1.5,
-      "home_price": -115,
+      "home_price": -110,
       "away_point": -1.5,
-      "away_price": -105,
-      "novig_home_cover": 0.5108
+      "away_price": -108,
+      "novig_home_cover": 0.5022
      },
      "total": {
       "point": 235.5,
@@ -4552,7 +4540,7 @@
     },
     "bovada": {
      "title": "Bovada",
-     "last_update": "2026-12-23T19:00:00Z",
+     "last_update": "2026-12-24T00:24:40Z",
      "ml": {
       "home": -105,
       "away": -115,
@@ -4574,7 +4562,7 @@
     },
     "espnbet": {
      "title": "theScore Bet",
-     "last_update": "2026-12-23T19:00:57Z",
+     "last_update": "2026-12-24T00:24:14Z",
      "ml": {
       "home": 105,
       "away": -125,
@@ -4596,7 +4584,7 @@
     },
     "lowvig": {
      "title": "LowVig.ag",
-     "last_update": "2026-12-23T19:00:24Z",
+     "last_update": "2026-12-24T00:24:27Z",
      "spread": {
       "home_point": 1.5,
       "home_price": -111,
